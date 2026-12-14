@@ -1,0 +1,36 @@
+python : D:\server\NX2Harmony\NX2Harmony\backends\SAR\.temp\sar-passdump-01\compare_attachments.py:49: DeprecationWarni
+ng: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+At line:16 char:101
++ ... ; Push-Location $d; $out = python compare_attachments.py 2>&1 | Out-S ...
++                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\server\NX2Ha...d_data instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  px = list(small.getdata())
+== per-image mean RGB (64x64 box downsample of the FULL image) ==
+  f600_scene     1280x720  mean 0.0000 0.0000 0.0000
+  f600_selfblit  1280x720  mean 0.0900 0.0958 0.1016
+  f600_present   1920x1080  mean 0.0401 0.0427 0.0452
+  f601_scene     1280x720  mean 0.0000 0.0000 0.0000
+  f601_selfblit  1280x720  mean 0.0900 0.0958 0.1016
+  f601_present   1920x1080  mean 0.0401 0.0427 0.0452
+
+== frame600: scene -> self-blit (is it identity?) ==
+  mean A 0.0000 0.0000 0.0000 | mean B 0.0900 0.0958 0.1016 | ratio 0.0000
+  IDENTICAL: every texel equal
+
+== frame601: scene -> self-blit (is it identity?) ==
+  mean A 0.0000 0.0000 0.0000 | mean B 0.0900 0.0958 0.1016 | ratio 0.0000
+  IDENTICAL: every texel equal
+
+== cross-frame: scene pass ==
+  mean A 0.0000 0.0000 0.0000 | mean B 0.0000 0.0000 0.0000 | ratio inf
+  IDENTICAL: every texel equal
+
+== cross-frame: self-blit pass ==
+  mean A 0.0900 0.0958 0.1016 | mean B 0.0900 0.0958 0.1016 | ratio 1.0000
+  IDENTICAL: every texel equal
+
+== cross-frame: present pass ==
+  mean A 0.0401 0.0427 0.0452 | mean B 0.0401 0.0427 0.0452 | ratio 1.0000
+  IDENTICAL: every texel equal

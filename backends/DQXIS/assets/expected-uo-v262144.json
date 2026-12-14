@@ -1,0 +1,73 @@
+{
+  "title": "010054B01AD92000",
+  "name": "Unicorn Overlord",
+  "version": "v262144",
+  "display_version": "1.05",
+  "sdk": "16.2.4",
+  "note": "Identities of the player's Unicorn Overlord 1.05 (v262144, Asian release: Korean / Traditional Chinese / Simplified Chinese) code modules, checked before every rewrite. The card is a combined image (\"1G+1U+2D\"): the base Program NCA (no BKTR section) and the update's (BKTR); native-harmonyos/uo/inspect_xci_uo.py records the exact SHA-256 of every ExeFS file in prepared/uo/base|update/extraction-manifest.json. Vanillaware engine, Switch 1 / NVN1, NintendoSDK 16.2.4 (the modules' SDK MW strings; the NCAs' sdk_addon field says 16.2.8.0). Only two code modules: main and sdk (no subsdk, no movie module). The RomFS image's marker is Unicorn.CPK and the game's data sits in five CRI CPKs inside it (the packer is not written yet, so no romfs size or hash is recorded here). build_id is NSO header 0x40-0x50 (16 bytes, what the rewrite scripts compare). rewritten_sha256 is recorded by the first verified rewrite (--record) and checked afterwards.",
+  "program_nca": {
+    "base": "160d1db236ac9d15b509ef661bf18b7b.nca",
+    "update": "7775044b7dbe321e834c4c79a48fcab5.nca"
+  },
+  "modules": [
+    "main",
+    "sdk"
+  ],
+  "build_id": {
+    "main": "9c3116f0333ea157526612d17354b375",
+    "sdk": "12f161039300861f1054371f0e36b8c9",
+    "rtld": "1c6daa47389cb7915f054cbe9750a98e"
+  },
+  "exefs_sha256": {
+    "main": "532c206d15f80003f2d0a93c1d20ec9ba381cefda2cc7e75db9cc415380dc40e",
+    "main.npdm": "71cd4b35fbd205786360c9816abe7a88ef593c1886176bad5e66241f9968c38b",
+    "rtld": "70d47e8ffa857b93ba69fcec3eee294b0bc5c32065a18c455c8eaf74a336acbd",
+    "sdk": "52523b917913f595773b5bccb6517769d5017d8434bb7b397abe1732e525c09d"
+  },
+  "base_exefs_sha256": {
+    "main": "38f6c81d44d653387a5053f7c01f2fe7d9adbdf5d2d7c06633638bf9a13614a6",
+    "main.npdm": "34aec3d8dc948bd6323371a0d9a16be5085a6e1d8626fc717a28ea9bd13e0f09",
+    "rtld": "70d47e8ffa857b93ba69fcec3eee294b0bc5c32065a18c455c8eaf74a336acbd",
+    "sdk": "52523b917913f595773b5bccb6517769d5017d8434bb7b397abe1732e525c09d"
+  },
+  "npdm": {
+    "name": "Application",
+    "flags": "0x27",
+    "address_space": "39-bit",
+    "system_resource_size": 0,
+    "main_thread_priority": 44,
+    "main_thread_core": 0,
+    "main_thread_stack_size": 1048576,
+    "program_id": "010054B01AD92000"
+  },
+  "memory": {
+    "note": "The 4 GB layout the port's loader has to keep: the program's memory map and pool, the rewritten modules' used pages about 92 MB; alloc_big_align on.",
+    "mem_reserve": "0x100000000",
+    "mem_alias": "0x10000000",
+    "mem_stack": "0x10000000",
+    "app_pool": "0xCD500000",
+    "heap": "about 3.12 GB",
+    "mem_used": "0x5c00000",
+    "alloc_big_align": true
+  },
+  "image": {
+    "main": {
+      "text": 8706768,
+      "rodata": 32225696,
+      "data": 2047208,
+      "bss": 31720216,
+      "size": 74702848
+    },
+    "sdk": {
+      "text": 6191328,
+      "rodata": 7324296,
+      "data": 432352,
+      "bss": 747296,
+      "size": 14700544
+    }
+  },
+  "rewritten_sha256": {
+    "main.patched.bin": "edad980cb30faa5438cab73fb20c292ff5eaf7ec4f6488e57d8aaf307f12c201",
+    "sdk.patched.bin": "bf516a55fcf8d043bc305162880015b011796c28144cc305211c25779777f891"
+  }
+}

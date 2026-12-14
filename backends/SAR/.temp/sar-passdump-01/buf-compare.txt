@@ -1,0 +1,422 @@
+=== structure of selected frames ===
+frame 272: 8 passes  4096x4096/d0 1280x720/d0 1280x720/d653 1280x720/d652 1280x720/d1 1280x720/d3 1280x720/d247 1920x1080/d1
+   additive quads (pass, vertex addr): [('p0136', '0x2164c84c00')]
+frame 273: 8 passes  4096x4096/d0 1280x720/d0 1280x720/d653 1280x720/d652 1280x720/d1 1280x720/d3 1280x720/d247 1920x1080/d1
+   additive quads (pass, vertex addr): [('p0144', '0x2164c84c00')]
+frame 274: 8 passes  4096x4096/d0 1280x720/d0 1280x720/d653 1280x720/d652 1280x720/d1 1280x720/d3 1280x720/d298 1920x1080/d1
+   additive quads (pass, vertex addr): [('p0152', '0x2164c84c00')]
+frame 275: 8 passes  4096x4096/d0 1280x720/d0 1280x720/d653 1280x720/d652 1280x720/d1 1280x720/d3 1280x720/d298 1920x1080/d1
+   additive quads (pass, vertex addr): [('p0160', '0x2164c84c00')]
+
+=== position-wise pool snapshot comparison ===
+--- frame 272 vs 273 (passes 8 / 8) ---
+    pos0  p0132/p0140 4096x4096/d0     diff=  4024 / 65536
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x05340..0x053c0 (guest 0x2164c85340) n=128
+        off 0x05800..0x05840 (guest 0x2164c85800) n=64
+        off 0x05a00..0x05a60 (guest 0x2164c85a00) n=96
+        off 0x05c40..0x05c60 (guest 0x2164c85c40) n=32
+        off 0x05d02..0x05d10 (guest 0x2164c85d02) n=14
+        off 0x05e01..0x061f8 (guest 0x2164c85e01) n=1015
+        off 0x06249..0x06540 (guest 0x2164c86249) n=759
+        off 0x06581..0x06640 (guest 0x2164c86581) n=191
+        off 0x06681..0x06900 (guest 0x2164c86681) n=639
+        off 0x069c9..0x06a7f (guest 0x2164c869c9) n=182
+        off 0x06ac1..0x0707f (guest 0x2164c86ac1) n=1470
+        off 0x07149..0x07180 (guest 0x2164c87149) n=55
+        ... 44 more regions
+    pos1  p0133/p0141 1280x720/d0      diff=  4000 / 65536
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x05340..0x053c0 (guest 0x2164c85340) n=128
+        off 0x05800..0x05840 (guest 0x2164c85800) n=64
+        off 0x05a00..0x05a60 (guest 0x2164c85a00) n=96
+        off 0x05c40..0x05c60 (guest 0x2164c85c40) n=32
+        off 0x05d02..0x05d10 (guest 0x2164c85d02) n=14
+        off 0x05e01..0x061f8 (guest 0x2164c85e01) n=1015
+        off 0x06249..0x06540 (guest 0x2164c86249) n=759
+        off 0x06581..0x06640 (guest 0x2164c86581) n=191
+        off 0x06681..0x06900 (guest 0x2164c86681) n=639
+        off 0x069c9..0x06a7f (guest 0x2164c869c9) n=182
+        off 0x06ac1..0x0707f (guest 0x2164c86ac1) n=1470
+        off 0x07149..0x07180 (guest 0x2164c87149) n=55
+        ... 45 more regions
+    pos2  p0134/p0142 1280x720/d653    diff=  3920 / 65536
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x05340..0x053c0 (guest 0x2164c85340) n=128
+        off 0x05800..0x05840 (guest 0x2164c85800) n=64
+        off 0x05a00..0x05a60 (guest 0x2164c85a00) n=96
+        off 0x05c40..0x05c60 (guest 0x2164c85c40) n=32
+        off 0x05d02..0x05d10 (guest 0x2164c85d02) n=14
+        off 0x05e01..0x061f8 (guest 0x2164c85e01) n=1015
+        off 0x06249..0x06540 (guest 0x2164c86249) n=759
+        off 0x06581..0x06640 (guest 0x2164c86581) n=191
+        off 0x06681..0x06900 (guest 0x2164c86681) n=639
+        off 0x069c9..0x06a7f (guest 0x2164c869c9) n=182
+        off 0x06ac1..0x0707f (guest 0x2164c86ac1) n=1470
+        off 0x07149..0x07180 (guest 0x2164c87149) n=55
+        ... 42 more regions
+    pos3  p0135/p0143 1280x720/d652    diff=  5100 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb2..0x00cb7 (guest 0x2164c80cb2) n=5
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x04e00..0x04e60 (guest 0x2164c84e00) n=96
+        off 0x04f00..0x04fc0 (guest 0x2164c84f00) n=192
+        off 0x05040..0x0505f (guest 0x2164c85040) n=31
+        off 0x05100..0x0510b (guest 0x2164c85100) n=11
+        off 0x05200..0x05260 (guest 0x2164c85200) n=96
+        off 0x05300..0x053c0 (guest 0x2164c85300) n=192
+        off 0x05440..0x0545e (guest 0x2164c85440) n=30
+        off 0x05640..0x0565e (guest 0x2164c85640) n=30
+        ... 47 more regions
+    pos4  p0136/p0144 1280x720/d1      diff=  4005 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb2..0x00cb7 (guest 0x2164c80cb2) n=5
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x04e00..0x04e60 (guest 0x2164c84e00) n=96
+        off 0x04f00..0x04fc0 (guest 0x2164c84f00) n=192
+        off 0x05040..0x0505f (guest 0x2164c85040) n=31
+        off 0x05100..0x0510b (guest 0x2164c85100) n=11
+        off 0x05200..0x05260 (guest 0x2164c85200) n=96
+        off 0x05300..0x053c0 (guest 0x2164c85300) n=192
+        off 0x05440..0x0545e (guest 0x2164c85440) n=30
+        off 0x05640..0x0565e (guest 0x2164c85640) n=30
+        ... 47 more regions
+    pos5  p0137/p0145 1280x720/d3      diff=  3909 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb2..0x00cb7 (guest 0x2164c80cb2) n=5
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x04e00..0x04e60 (guest 0x2164c84e00) n=96
+        off 0x04f00..0x04fc0 (guest 0x2164c84f00) n=192
+        off 0x05040..0x0505f (guest 0x2164c85040) n=31
+        off 0x05100..0x0510b (guest 0x2164c85100) n=11
+        off 0x05200..0x05260 (guest 0x2164c85200) n=96
+        off 0x05300..0x053c0 (guest 0x2164c85300) n=192
+        off 0x05440..0x0545e (guest 0x2164c85440) n=30
+        off 0x05640..0x0565e (guest 0x2164c85640) n=30
+        ... 50 more regions
+    pos6  p0138/p0146 1280x720/d247    diff=  3661 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb2..0x00cb7 (guest 0x2164c80cb2) n=5
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x04e00..0x04e60 (guest 0x2164c84e00) n=96
+        off 0x04f00..0x04fc0 (guest 0x2164c84f00) n=192
+        off 0x05040..0x0505f (guest 0x2164c85040) n=31
+        off 0x05100..0x0510b (guest 0x2164c85100) n=11
+        off 0x05200..0x05260 (guest 0x2164c85200) n=96
+        off 0x05300..0x053c0 (guest 0x2164c85300) n=192
+        off 0x05440..0x0545e (guest 0x2164c85440) n=30
+        off 0x05640..0x0565e (guest 0x2164c85640) n=30
+        ... 53 more regions
+    pos7  p0139/p0147 1920x1080/d1     diff=  3473 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb2..0x00cb7 (guest 0x2164c80cb2) n=5
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x04e00..0x04e60 (guest 0x2164c84e00) n=96
+        off 0x04f00..0x04fc0 (guest 0x2164c84f00) n=192
+        off 0x05040..0x0505f (guest 0x2164c85040) n=31
+        off 0x05100..0x0510b (guest 0x2164c85100) n=11
+        off 0x05200..0x05260 (guest 0x2164c85200) n=96
+        off 0x05300..0x0533c (guest 0x2164c85300) n=60
+        off 0x05382..0x053c0 (guest 0x2164c85382) n=62
+        off 0x05440..0x0545e (guest 0x2164c85440) n=30
+        ... 56 more regions
+
+--- frame 273 vs 274 (passes 8 / 8) ---
+    pos0  p0140/p0148 4096x4096/d0     diff=  1736 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb2..0x00cb7 (guest 0x2164c80cb2) n=5
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x04e00..0x04e60 (guest 0x2164c84e00) n=96
+        off 0x04f00..0x04fc0 (guest 0x2164c84f00) n=192
+        off 0x05040..0x0505f (guest 0x2164c85040) n=31
+        off 0x05100..0x0510b (guest 0x2164c85100) n=11
+        off 0x05200..0x05260 (guest 0x2164c85200) n=96
+        off 0x05300..0x0533c (guest 0x2164c85300) n=60
+        ... 36 more regions
+    pos1  p0141/p0149 1280x720/d0      diff=  1777 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb2..0x00cb7 (guest 0x2164c80cb2) n=5
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x04e00..0x04e60 (guest 0x2164c84e00) n=96
+        off 0x04f00..0x04fc0 (guest 0x2164c84f00) n=192
+        off 0x05040..0x0505f (guest 0x2164c85040) n=31
+        off 0x05100..0x0510b (guest 0x2164c85100) n=11
+        off 0x05200..0x05260 (guest 0x2164c85200) n=96
+        off 0x05300..0x0533c (guest 0x2164c85300) n=60
+        ... 37 more regions
+    pos2  p0142/p0150 1280x720/d653    diff=  1849 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb2..0x00cb7 (guest 0x2164c80cb2) n=5
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x04e00..0x04e60 (guest 0x2164c84e00) n=96
+        off 0x04f00..0x04fc0 (guest 0x2164c84f00) n=192
+        off 0x05040..0x0505f (guest 0x2164c85040) n=31
+        off 0x05100..0x0510b (guest 0x2164c85100) n=11
+        off 0x05200..0x05260 (guest 0x2164c85200) n=96
+        off 0x05300..0x0533c (guest 0x2164c85300) n=60
+        ... 37 more regions
+    pos3  p0143/p0151 1280x720/d652    diff=   180 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x06302..0x06310 (guest 0x2164c86302) n=14
+        off 0x06681..0x066c0 (guest 0x2164c86681) n=63
+        off 0x06909..0x0693f (guest 0x2164c86909) n=54
+        off 0x07041..0x0707f (guest 0x2164c87041) n=62
+        off 0x09082..0x09100 (guest 0x2164c89082) n=126
+        off 0x09a00..0x09a03 (guest 0x2164c89a00) n=3
+        off 0x09a14..0x09a18 (guest 0x2164c89a14) n=4
+        off 0x09a33..0x09a3c (guest 0x2164c89a33) n=9
+        off 0x0a900..0x0a92c (guest 0x2164c8a900) n=44
+        off 0x0a93e..0x0a940 (guest 0x2164c8a93e) n=2
+    pos4  p0144/p0152 1280x720/d1      diff=  1517 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x05f01..0x05f10 (guest 0x2164c85f01) n=15
+        off 0x06101..0x06110 (guest 0x2164c86101) n=15
+        off 0x06302..0x06310 (guest 0x2164c86302) n=14
+        off 0x06401..0x06438 (guest 0x2164c86401) n=55
+        off 0x06501..0x066c0 (guest 0x2164c86501) n=447
+        off 0x06909..0x0693f (guest 0x2164c86909) n=54
+        off 0x06c09..0x06c40 (guest 0x2164c86c09) n=55
+        off 0x06e01..0x06e3f (guest 0x2164c86e01) n=62
+        off 0x07041..0x071ff (guest 0x2164c87041) n=446
+        off 0x07481..0x074ff (guest 0x2164c87481) n=126
+        ... 22 more regions
+    pos5  p0145/p0153 1280x720/d3      diff=  1599 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x05f01..0x05f10 (guest 0x2164c85f01) n=15
+        off 0x06101..0x06110 (guest 0x2164c86101) n=15
+        off 0x06302..0x06310 (guest 0x2164c86302) n=14
+        off 0x06401..0x06438 (guest 0x2164c86401) n=55
+        off 0x06501..0x066c0 (guest 0x2164c86501) n=447
+        off 0x06909..0x0693f (guest 0x2164c86909) n=54
+        off 0x06c09..0x06c40 (guest 0x2164c86c09) n=55
+        off 0x06e01..0x06e3f (guest 0x2164c86e01) n=62
+        off 0x07041..0x071ff (guest 0x2164c87041) n=446
+        off 0x07481..0x074ff (guest 0x2164c87481) n=126
+        ... 25 more regions
+    pos6  p0146/p0154 1280x720/d247    diff=  1599 / 65536  ROLE-MISMATCH(1280x720/d298)
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x05f01..0x05f10 (guest 0x2164c85f01) n=15
+        off 0x06101..0x06110 (guest 0x2164c86101) n=15
+        off 0x06302..0x06310 (guest 0x2164c86302) n=14
+        off 0x06401..0x06438 (guest 0x2164c86401) n=55
+        off 0x06501..0x066c0 (guest 0x2164c86501) n=447
+        off 0x06909..0x0693f (guest 0x2164c86909) n=54
+        off 0x06c09..0x06c40 (guest 0x2164c86c09) n=55
+        off 0x06e01..0x06e3f (guest 0x2164c86e01) n=62
+        off 0x07041..0x071ff (guest 0x2164c87041) n=446
+        off 0x07481..0x074ff (guest 0x2164c87481) n=126
+        ... 25 more regions
+    pos7  p0147/p0155 1920x1080/d1     diff=  1599 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x05f01..0x05f10 (guest 0x2164c85f01) n=15
+        off 0x06101..0x06110 (guest 0x2164c86101) n=15
+        off 0x06302..0x06310 (guest 0x2164c86302) n=14
+        off 0x06401..0x06438 (guest 0x2164c86401) n=55
+        off 0x06501..0x066c0 (guest 0x2164c86501) n=447
+        off 0x06909..0x0693f (guest 0x2164c86909) n=54
+        off 0x06c09..0x06c40 (guest 0x2164c86c09) n=55
+        off 0x06e01..0x06e3f (guest 0x2164c86e01) n=62
+        off 0x07041..0x071ff (guest 0x2164c87041) n=446
+        off 0x07481..0x074ff (guest 0x2164c87481) n=126
+        ... 25 more regions
+
+--- frame 274 vs 275 (passes 8 / 8) ---
+    pos0  p0148/p0156 4096x4096/d0     diff=  4942 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb0..0x00cb7 (guest 0x2164c80cb0) n=7
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x05040..0x05060 (guest 0x2164c85040) n=32
+        off 0x05834..0x05860 (guest 0x2164c85834) n=44
+        off 0x05c02..0x05c18 (guest 0x2164c85c02) n=22
+        off 0x05c30..0x05c60 (guest 0x2164c85c30) n=48
+        off 0x05f01..0x05f10 (guest 0x2164c85f01) n=15
+        off 0x06000..0x06060 (guest 0x2164c86000) n=96
+        ... 47 more regions
+    pos1  p0149/p0157 1280x720/d0      diff=  4898 / 65536
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb0..0x00cb7 (guest 0x2164c80cb0) n=7
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x05040..0x05060 (guest 0x2164c85040) n=32
+        off 0x05834..0x05860 (guest 0x2164c85834) n=44
+        off 0x05c02..0x05c18 (guest 0x2164c85c02) n=22
+        off 0x05c30..0x05c60 (guest 0x2164c85c30) n=48
+        off 0x05f01..0x05f10 (guest 0x2164c85f01) n=15
+        off 0x06000..0x06060 (guest 0x2164c86000) n=96
+        off 0x06101..0x06110 (guest 0x2164c86101) n=15
+        ... 48 more regions
+    pos2  p0150/p0158 1280x720/d653    diff=  4835 / 65536
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb0..0x00cb7 (guest 0x2164c80cb0) n=7
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x05040..0x05060 (guest 0x2164c85040) n=32
+        off 0x05834..0x05860 (guest 0x2164c85834) n=44
+        off 0x05b02..0x05b10 (guest 0x2164c85b02) n=14
+        off 0x05c02..0x05c18 (guest 0x2164c85c02) n=22
+        off 0x05c30..0x05c60 (guest 0x2164c85c30) n=48
+        off 0x05f01..0x05f10 (guest 0x2164c85f01) n=15
+        off 0x06000..0x06060 (guest 0x2164c86000) n=96
+        ... 50 more regions
+    pos3  p0151/p0159 1280x720/d652    diff=  4846 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00286..0x00288 (guest 0x2164c80286) n=2
+        off 0x002ae..0x002b0 (guest 0x2164c802ae) n=2
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb0..0x00cb7 (guest 0x2164c80cb0) n=7
+        off 0x04440..0x04460 (guest 0x2164c84440) n=32
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x05040..0x05060 (guest 0x2164c85040) n=32
+        off 0x05834..0x05860 (guest 0x2164c85834) n=44
+        off 0x05b02..0x05b10 (guest 0x2164c85b02) n=14
+        off 0x05c02..0x05c18 (guest 0x2164c85c02) n=22
+        off 0x05c30..0x05c60 (guest 0x2164c85c30) n=48
+        off 0x05f01..0x05f10 (guest 0x2164c85f01) n=15
+        ... 48 more regions
+    pos4  p0152/p0160 1280x720/d1      diff=  3926 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb0..0x00cb7 (guest 0x2164c80cb0) n=7
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x05040..0x05060 (guest 0x2164c85040) n=32
+        off 0x05834..0x05860 (guest 0x2164c85834) n=44
+        off 0x05a00..0x05a18 (guest 0x2164c85a00) n=24
+        off 0x05a30..0x05a5f (guest 0x2164c85a30) n=47
+        off 0x05b02..0x05b10 (guest 0x2164c85b02) n=14
+        off 0x05c02..0x05c18 (guest 0x2164c85c02) n=22
+        off 0x05c30..0x05c5f (guest 0x2164c85c30) n=47
+        off 0x05d02..0x05d10 (guest 0x2164c85d02) n=14
+        off 0x05e00..0x05e40 (guest 0x2164c85e00) n=64
+        ... 47 more regions
+    pos5  p0153/p0161 1280x720/d3      diff=  3931 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb0..0x00cb7 (guest 0x2164c80cb0) n=7
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x05040..0x05060 (guest 0x2164c85040) n=32
+        off 0x05440..0x0545f (guest 0x2164c85440) n=31
+        off 0x05834..0x05860 (guest 0x2164c85834) n=44
+        off 0x05a00..0x05a18 (guest 0x2164c85a00) n=24
+        off 0x05a30..0x05a5f (guest 0x2164c85a30) n=47
+        off 0x05b02..0x05b10 (guest 0x2164c85b02) n=14
+        off 0x05c02..0x05c18 (guest 0x2164c85c02) n=22
+        off 0x05c30..0x05c5f (guest 0x2164c85c30) n=47
+        off 0x05d02..0x05d10 (guest 0x2164c85d02) n=14
+        ... 52 more regions
+    pos6  p0154/p0162 1280x720/d298    diff=  3988 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb0..0x00cb7 (guest 0x2164c80cb0) n=7
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x05040..0x05060 (guest 0x2164c85040) n=32
+        off 0x05440..0x0545f (guest 0x2164c85440) n=31
+        off 0x05834..0x05860 (guest 0x2164c85834) n=44
+        off 0x05a00..0x05a18 (guest 0x2164c85a00) n=24
+        off 0x05a30..0x05a5f (guest 0x2164c85a30) n=47
+        off 0x05b02..0x05b10 (guest 0x2164c85b02) n=14
+        off 0x05c02..0x05c18 (guest 0x2164c85c02) n=22
+        off 0x05c30..0x05c5f (guest 0x2164c85c30) n=47
+        off 0x05d02..0x05d10 (guest 0x2164c85d02) n=14
+        ... 53 more regions
+    pos7  p0155/p0163 1920x1080/d1     diff=  4169 / 65536
+        off 0x00008..0x0000b (guest 0x2164c80008) n=3
+        off 0x00c80..0x00c83 (guest 0x2164c80c80) n=3
+        off 0x00cb0..0x00cb7 (guest 0x2164c80cb0) n=7
+        off 0x04640..0x04660 (guest 0x2164c84640) n=32
+        off 0x04a40..0x04a60 (guest 0x2164c84a40) n=32
+        off 0x05040..0x05060 (guest 0x2164c85040) n=32
+        off 0x05440..0x0545f (guest 0x2164c85440) n=31
+        off 0x05640..0x0565f (guest 0x2164c85640) n=31
+        off 0x05834..0x05860 (guest 0x2164c85834) n=44
+        off 0x05a00..0x05a18 (guest 0x2164c85a00) n=24
+        off 0x05a30..0x05a5f (guest 0x2164c85a30) n=47
+        off 0x05b02..0x05b10 (guest 0x2164c85b02) n=14
+        off 0x05c02..0x05c18 (guest 0x2164c85c02) n=22
+        off 0x05c30..0x05c5f (guest 0x2164c85c30) n=47
+        ... 51 more regions
+
+=== additive quad vertex records (4 x 24 bytes at addr+0x60) ===
+frame 272 p0136 @0x2164c84c00 off=0x04c60
+    v0:     0.0000        nan  1977.0000  1517.0000    89.0000   101.0000
+    v1:     0.0000        nan  1703.0000  1703.0000    89.0000   147.0000
+    v2:     0.0000        nan  1703.0000  1747.0000   135.0000   101.0000
+    v3:     0.0000        nan  1747.0000  1703.0000   135.0000   101.0000
+    raw: 00000000ffffffff0020f74400a0bd440000b2420000ca4200000000ffffffff00e0d44400e0d4440000b24200001343
+frame 273 p0144 @0x2164c84c00 off=0x04c60
+    v0:     0.0000        nan  1977.0000  1517.0000    89.0000   101.0000
+    v1:     0.0000        nan  1703.0000  1703.0000    89.0000   147.0000
+    v2:     0.0000        nan  1703.0000  1747.0000   135.0000   101.0000
+    v3:     0.0000        nan  1747.0000  1703.0000   135.0000   101.0000
+    raw: 00000000ffffffff0020f74400a0bd440000b2420000ca4200000000ffffffff00e0d44400e0d4440000b24200001343
+frame 274 p0152 @0x2164c84c00 off=0x04c60
+    v0:     0.0000        nan  1977.0000  1517.0000    89.0000   101.0000
+    v1:     0.0000        nan  1703.0000  1703.0000    89.0000   147.0000
+    v2:     0.0000        nan  1703.0000  1747.0000   135.0000   101.0000
+    v3:     0.0000        nan  1747.0000  1703.0000   135.0000   101.0000
+    raw: 00000000ffffffff0020f74400a0bd440000b2420000ca4200000000ffffffff00e0d44400e0d4440000b24200001343
+frame 275 p0160 @0x2164c84c00 off=0x04c60
+    v0:     0.0000        nan  1977.0000  1517.0000    89.0000   101.0000
+    v1:     0.0000        nan  1703.0000  1703.0000    89.0000   147.0000
+    v2:     0.0000        nan  1703.0000  1747.0000   135.0000   101.0000
+    v3:     0.0000        nan  1747.0000  1703.0000   135.0000   101.0000
+    raw: 00000000ffffffff0020f74400a0bd440000b2420000ca4200000000ffffffff00e0d44400e0d4440000b24200001343

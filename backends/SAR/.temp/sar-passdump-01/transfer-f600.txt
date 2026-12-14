@@ -1,0 +1,50 @@
+=== frame600 present pass p0003 (input p0002) ===
+input  p0002_c0_37_1280x720.raw (1280x720)
+output p0003_c0_37_1920x1080.raw (1920x1080), compared over written vp 1280x720
+texels compared: 921600
+texels with ANY channel changed: 0 (0.000%)
+per-channel exact-equal count: [921600, 921600, 921600, 921600]
+per-channel exact-equal pct:   ['100.00%', '100.00%', '100.00%', '100.00%']
+mean input  (0..255): ['22.948', '24.431', '25.897', '255.000']
+mean output (0..255): ['22.948', '24.431', '25.897', '255.000']
+mean output/input:    ['1.0000', '1.0000', '1.0000', '1.0000']
+out/in ratio samples (in>=32): 1208329
+  min 1.0000  p1 1.0000  p25 1.0000  MEDIAN 1.0000  p75 1.0000  p99 1.0000  max 1.0000
+mapping input_value -> {output_value: count} (top 4 outputs):
+  in= 16  n=  1655  out=16:100.0%
+  in= 32  n=    47  out=32:100.0%
+  in= 64  n=    39  out=64:100.0%
+  in= 96  n=    92  out=96:100.0%
+  in=128  n=    66  out=128:100.0%
+  in=160  n=    75  out=160:100.0%
+  in=192  n=   104  out=192:100.0%
+  in=224  n=   129  out=224:100.0%
+  in=255  n=1149352  out=255:100.0%
+outside-vp region (x>=1280 or y>=720) sample means:
+  sampled 23776 texels, mean ['0.000', '0.000', '0.000', '0.000']
+
+=== frame601 present pass p0007 (input p0006) ===
+input  p0006_c0_37_1280x720.raw (1280x720)
+output p0007_c0_37_1920x1080.raw (1920x1080), compared over written vp 1280x720
+texels compared: 921600
+texels with ANY channel changed: 0 (0.000%)
+per-channel exact-equal count: [921600, 921600, 921600, 921600]
+per-channel exact-equal pct:   ['100.00%', '100.00%', '100.00%', '100.00%']
+mean input  (0..255): ['22.948', '24.431', '25.897', '255.000']
+mean output (0..255): ['22.948', '24.431', '25.897', '255.000']
+mean output/input:    ['1.0000', '1.0000', '1.0000', '1.0000']
+out/in ratio samples (in>=32): 1208329
+  min 1.0000  p1 1.0000  p25 1.0000  MEDIAN 1.0000  p75 1.0000  p99 1.0000  max 1.0000
+mapping input_value -> {output_value: count} (top 4 outputs):
+  in= 16  n=  1655  out=16:100.0%
+  in= 32  n=    47  out=32:100.0%
+  in= 64  n=    39  out=64:100.0%
+  in= 96  n=    92  out=96:100.0%
+  in=128  n=    66  out=128:100.0%
+  in=160  n=    75  out=160:100.0%
+  in=192  n=   104  out=192:100.0%
+  in=224  n=   129  out=224:100.0%
+  in=255  n=1149352  out=255:100.0%
+outside-vp region (x>=1280 or y>=720) sample means:
+  sampled 23776 texels, mean ['0.000', '0.000', '0.000', '0.000']
+

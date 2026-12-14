@@ -1,0 +1,13 @@
+frames: [331, 332]
+  frame 331: 297 draws, 10 passes
+  frame 332: 297 draws, 10 passes
+
+=== frame 332 vs base 331 ===
+  [a:all-hex] draws 297 vs 297
+    differing draw lines: 0 / 297
+  [b:ranges-only] draws 297 vs 297
+    differing draw lines: 0 / 297
+  pass lines identical (all-hex normalized): False (10 vs 10)
+    first pass diff #0
+      base: p1703 4096x4096 colour 1 depth fmt 0 draws 0 cleared @ c0@@ clear0=00000000,00000000,00000000,3f800000(0)
+      this: p1713 4096x4096 colour 1 depth fmt 0 draws 0 cleared @ c0@@ clear0=00000000,00000000,00000000,3f800000(0)

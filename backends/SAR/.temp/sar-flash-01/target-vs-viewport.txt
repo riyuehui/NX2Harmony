@@ -1,0 +1,250 @@
+== F262 ==
+  pass 3(g3) target 1280x720
+      target 0x5b139d6d48: loaded (not cleared) | also in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b139d6d48: loaded (not cleared) | also in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 4(g4) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 2
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 2
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 6(g6) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 4
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 4
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 7(g7) target 1920x1080
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F270 ==
+  pass 7(g5) target 1920x1080
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F299 ==
+  pass 2(g2) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 3(g3) target 1280x720
+      target 0x5b139d6d48: loaded (not cleared) | also in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b139d6d48: loaded (not cleared) | also in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 4(g4) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 2
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 2
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 5(g9) target 1920x1080
+      target 0x5b113dacb8: loaded (not cleared) | also in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b113dacb8: loaded (not cleared) | also in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F318 ==
+  pass 5(g5) target 1280x720
+      target 0x5b139d6d48: loaded (not cleared) | also in the other frame | lastdraw pass 3
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b139d6d48: loaded (not cleared) | also in the other frame | lastdraw pass 3
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 6(g6) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 4
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 4
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 7(g7) target 1920x1080
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F446 ==
+  pass 2(g2) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 3(g3) target 1920x1080
+      target 0x5b13073dc8: loaded (not cleared) | also in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b13073dc8: loaded (not cleared) | also in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F753 ==
+  pass 2(g2) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F800 ==
+== F830 ==
+  pass 11(g11) target 1280x720
+      target 0x5b139d6d48: loaded (not cleared) | also in the other frame | lastdraw pass 9
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b139d6d48: loaded (not cleared) | also in the other frame | lastdraw pass 9
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F850 ==
+  pass 11(g11) target 1280x720
+      target 0x5b139d6d48: loaded (not cleared) | also in the other frame | lastdraw pass 9
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b139d6d48: loaded (not cleared) | also in the other frame | lastdraw pass 9
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 14(g14) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 12
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 12
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 15(g15) target 1920x1080
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F850 ==
+  pass 13(g13) target 1280x720
+      target 0x5b139d6d48: loaded (not cleared) | also in the other frame | lastdraw pass 11
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b139d6d48: loaded (not cleared) | also in the other frame | lastdraw pass 11
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 14(g14) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 12
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 12
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 15(g15) target 1920x1080
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F989 ==
+  pass 5(g5) target 1920x1080
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F1035 ==
+  pass 7(g7) target 1920x1080
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F1039 ==
+  pass 7(g7) target 1920x1080
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F1042 ==
+  pass 7(g7) target 1920x1080
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F1076 ==
+  pass 7(g7) target 1920x1080
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F1111 ==
+  pass 7(g7) target 1920x1080
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F1111 ==
+  pass 7(g7) target 1920x1080
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F1113 ==
+  pass 7(g7) target 1920x1080
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F1115 ==
+  pass 7(g7) target 1920x1080
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F1324 ==
+  pass 7(g7) target 1920x1080
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F1403 ==
+  pass 7(g7) target 1920x1080
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F1544 ==
+  pass 3(g3) target 1920x1080
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F5918 ==
+  pass 4(g4) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 2
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 2
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 6(g6) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 4
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 4
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 8(g8) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 6
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 6
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 10(g10) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 8
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 8
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 11(g11) target 1920x1080
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F5920 ==
+  pass 9(g11) target 1920x1080
+      target 0x5b13073dc8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b113dacb8: loaded (not cleared) | NOT in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+== F7037 ==
+  pass 2(g2) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 4(g4) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 2
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 2
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 6(g6) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 4
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 4
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 8(g8) target 1280x720
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 6
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b1133fd48: loaded (not cleared) | also in the other frame | lastdraw pass 6
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+  pass 9(g9) target 1920x1080
+      target 0x5b113dacb8: loaded (not cleared) | also in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,
+      target 0x5b113dacb8: loaded (not cleared) | also in the other frame | lastdraw pass -1
+      viewport 0 0 1280 720,  scissor 0 0 1280 720,

@@ -1,0 +1,29 @@
+# DRAGON QUEST XI S 1.0.4 (dqxis262144): sign-offs for the fallback failure classes (dqxis_seed.py --classify reads this).
+# variant <TAB> class <TAB> who and why. A class names a failure, it does not pass it: without a row here the step fails.
+#
+# Policy agreed with the user on 2026-12-11: build the full seed now, geometry excluded for the time being.
+#   * the 23 geometry keys are inventoried and gated but not planned -- the shared translation chain accepts vs/ps/cs
+#     only (totk_xlate Service.cs:409). Supporting them means changing a component UO/SAR/KSA share, which is a separate
+#     decision; whether the game ever binds one is a question for device evidence.
+#   * the compute modules SPIRV-Cross refuses with `nullptr` are left out of the seed; the runtime skips that draw and
+#     requests the shader on the device (vk_shader.c), so a missing module is a stall, not a crash.
+#
+# The full pass of 2026-12-11 named them: 38,869 planned requests (vs 4,654 + ps 33,981 + cs 234), 38,856 translated,
+# 13 failed, every one a compute module SPIRV-Cross refuses with nullptr, 0 unclassified. spirv-val then found 0 invalid
+# of the 38,856. The bounded 623-key sample's 12 compute failures all reproduced; a00a3b7d9513bfca is the thirteenth.
+# Each row below signs off one of those 13 under the policy above: the module is left out of the seed, the runtime skips
+# that dispatch and requests the shader on the device. This is an exclusion, not a repair -- if the game binds one of
+# these 13 compute shaders, that effect stalls until a device fill or a SPIRV-Cross fix supplies it.
+1017b494e294dea0754b0dcbe434832cd89c681943788748be65db6b1f9afe04-b7530f698e76	xlate:sc-nullptr-compute	user 2026-12-11 (full seed, geometry excluded): SPIRV-Cross nullptr on this compute module; left out, the dispatch skipped and requested on the device (vk_shader.c). Full pass: 13 of 234 compute keys.
+22d45abf1403c03dd77c65a29ef9b6a0410e6dd90e9edb3b1257dbcbe082af08-b7530f698e76	xlate:sc-nullptr-compute	user 2026-12-11 (full seed, geometry excluded): SPIRV-Cross nullptr on this compute module; left out, the dispatch skipped and requested on the device (vk_shader.c). Full pass: 13 of 234 compute keys.
+4e49b65f714378bade3347523b1c45046b9bba9ec806af99809cd25ecaa66b79-b7530f698e76	xlate:sc-nullptr-compute	user 2026-12-11 (full seed, geometry excluded): SPIRV-Cross nullptr on this compute module; left out, the dispatch skipped and requested on the device (vk_shader.c). Full pass: 13 of 234 compute keys.
+4faf4f12b6fdd2f560acd6531bbd12363cd29b0272f3944a987d1d7ad4bf0d0a-b7530f698e76	xlate:sc-nullptr-compute	user 2026-12-11 (full seed, geometry excluded): SPIRV-Cross nullptr on this compute module; left out, the dispatch skipped and requested on the device (vk_shader.c). Full pass: 13 of 234 compute keys.
+89bebaf83cefc1926882f83869e194c7107ac6cc6eaedbdf5b2e451b81a67645-b7530f698e76	xlate:sc-nullptr-compute	user 2026-12-11 (full seed, geometry excluded): SPIRV-Cross nullptr on this compute module; left out, the dispatch skipped and requested on the device (vk_shader.c). Full pass: 13 of 234 compute keys.
+8c0675ac7a5e136ee6e9748efb40a6d8d15f984477b6ff389a923a9a6cd11c7e-b7530f698e76	xlate:sc-nullptr-compute	user 2026-12-11 (full seed, geometry excluded): SPIRV-Cross nullptr on this compute module; left out, the dispatch skipped and requested on the device (vk_shader.c). Full pass: 13 of 234 compute keys.
+90654df14691d66a055a559b1bf9cb81178966b70955c616d5c338ef6d8eebc2-b7530f698e76	xlate:sc-nullptr-compute	user 2026-12-11 (full seed, geometry excluded): SPIRV-Cross nullptr on this compute module; left out, the dispatch skipped and requested on the device (vk_shader.c). Full pass: 13 of 234 compute keys.
+a00a3b7d9513bfcaee86c5015b63caf8a31eca5c95cbd5a758d5436b75cb6a13-b7530f698e76	xlate:sc-nullptr-compute	user 2026-12-11 (full seed, geometry excluded): SPIRV-Cross nullptr on this compute module; left out, the dispatch skipped and requested on the device (vk_shader.c). Full pass: 13 of 234 compute keys; not in the 623-key sample.
+a667cfd7cb934fa747644ac98299b6e2091d50c1a397d07e1744ec34a0c187e3-b7530f698e76	xlate:sc-nullptr-compute	user 2026-12-11 (full seed, geometry excluded): SPIRV-Cross nullptr on this compute module; left out, the dispatch skipped and requested on the device (vk_shader.c). Full pass: 13 of 234 compute keys.
+c727ba4792a83294f29ad9898bee7cba1186cbf284c6611b061908674e58eb20-b7530f698e76	xlate:sc-nullptr-compute	user 2026-12-11 (full seed, geometry excluded): SPIRV-Cross nullptr on this compute module; left out, the dispatch skipped and requested on the device (vk_shader.c). Full pass: 13 of 234 compute keys.
+dc466f844976c7696ee9cb09bd4bc664c5bbbc40dbfe6c2ac893bdbdd8356034-b7530f698e76	xlate:sc-nullptr-compute	user 2026-12-11 (full seed, geometry excluded): SPIRV-Cross nullptr on this compute module; left out, the dispatch skipped and requested on the device (vk_shader.c). Full pass: 13 of 234 compute keys.
+e4a5aeb290e809bc5784e7a77e25c648d305c596d8839b76c8bbba780d3904e6-b7530f698e76	xlate:sc-nullptr-compute	user 2026-12-11 (full seed, geometry excluded): SPIRV-Cross nullptr on this compute module; left out, the dispatch skipped and requested on the device (vk_shader.c). Full pass: 13 of 234 compute keys.
+fb84b2ab912c53867f8d7b1261881955e1816296fdcd82e7fe6b8ffcb7108514-b7530f698e76	xlate:sc-nullptr-compute	user 2026-12-11 (full seed, geometry excluded): SPIRV-Cross nullptr on this compute module; left out, the dispatch skipped and requested on the device (vk_shader.c). Full pass: 13 of 234 compute keys.

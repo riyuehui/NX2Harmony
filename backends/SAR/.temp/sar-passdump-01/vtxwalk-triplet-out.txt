@@ -1,0 +1,110 @@
+frames in index: [632, 633, 634, 635, 636]
+PRESENT probes : 5
+
+==============================================================================
+frame 632  probe line 53  -> pass p3205  lag_capture=0 nvtx=1 nubo=2
+
+  vtx s0  guest=0x2164c89600  bound=0x5b1133cf98+0x93f00 sz=96  frozen=True  pool=1
+    A cpu-record : len=96 nz=32/96 (logged nz=32)
+      quad signature: OK  (diff 0/96 vs ideal quad)
+    B gpu-bound  : file=pres_vtx_p3205_s0 len=96 nz=32  diff-vs-A=0
+      quad signature: OK  (diff 0/96 vs ideal quad)
+    C live-window: off=0x9600 len=96 nz=32  diff-vs-A=0 diff-vs-B=0
+
+  ubo r-1  guest=0x0  bound=0x5b1133e588+0xff0 sz=1392  frozen=False  pool=-
+    A cpu-record : len=0 nz=0/192 (logged nz=0)
+    B gpu-bound  : file=pres_ubo_p3205_r-1 len=256 nz=28  diff-vs-A=len mismatch
+      ndc matrix: n/a (RB_SUPPORT generated buffer, guest@0)
+    C live-window: unavailable (guest=none, in-window=no, sz=1392)
+
+  ubo r0  guest=0x2164c89700  bound=0x5b1133d070+0x2320 sz=192  frozen=False  pool=-
+    A cpu-record : len=192 nz=49/192 (logged nz=49)
+    B gpu-bound  : file=pres_ubo_p3205_r0 len=192 nz=49  diff-vs-A=0
+      ndc matrix: OK  (m0=0.0015625 m5=-0.0027778 m10=-0.0005000)
+    C live-window: off=0x9700 len=192 nz=49  diff-vs-A=0 diff-vs-B=0
+==============================================================================
+frame 633  probe line 279  -> pass p3219  lag_capture=0 nvtx=1 nubo=2
+
+  vtx s0  guest=0x2164c92800  bound=0x5b13ba8a90+0x580 sz=96  frozen=True  pool=1
+    A cpu-record : len=96 nz=32/96 (logged nz=32)
+      quad signature: OK  (diff 0/96 vs ideal quad)
+    B gpu-bound  : file=pres_vtx_p3219_s0 len=96 nz=32  diff-vs-A=0
+      quad signature: OK  (diff 0/96 vs ideal quad)
+    C live-window: off=0x12800 len=96 nz=32  diff-vs-A=0 diff-vs-B=0
+
+  ubo r-1  guest=0x0  bound=0x5b13ba8a90+0x10 sz=1392  frozen=False  pool=-
+    A cpu-record : len=0 nz=0/192 (logged nz=0)
+    B gpu-bound  : file=pres_ubo_p3219_r-1 len=256 nz=28  diff-vs-A=len mismatch
+      ndc matrix: n/a (RB_SUPPORT generated buffer, guest@0)
+    C live-window: unavailable (guest=none, in-window=no, sz=1392)
+
+  ubo r0  guest=0x2164c92900  bound=0x5b1133dd18+0x4590 sz=192  frozen=False  pool=-
+    A cpu-record : len=192 nz=49/192 (logged nz=49)
+    B gpu-bound  : file=pres_ubo_p3219_r0 len=192 nz=49  diff-vs-A=0
+      ndc matrix: OK  (m0=0.0015625 m5=-0.0027778 m10=-0.0005000)
+    C live-window: off=0x12900 len=192 nz=49  diff-vs-A=0 diff-vs-B=0
+==============================================================================
+frame 634  probe line 814  -> pass p3237  lag_capture=0 nvtx=1 nubo=2
+
+  vtx s0  guest=0x2164c93c00  bound=0x5b1133f4b8+0x22b0 sz=96  frozen=True  pool=1
+    A cpu-record : len=96 nz=32/96 (logged nz=32)
+      quad signature: OK  (diff 0/96 vs ideal quad)
+    B gpu-bound  : file=pres_vtx_p3237_s0 len=96 nz=32  diff-vs-A=0
+      quad signature: OK  (diff 0/96 vs ideal quad)
+    C live-window: off=0x13c00 len=96 nz=32  diff-vs-A=0 diff-vs-B=0
+
+  ubo r-1  guest=0x0  bound=0x5b1133f4b8+0x1d40 sz=1392  frozen=False  pool=-
+    A cpu-record : len=0 nz=0/192 (logged nz=0)
+    B gpu-bound  : file=pres_ubo_p3237_r-1 len=256 nz=28  diff-vs-A=len mismatch
+      ndc matrix: n/a (RB_SUPPORT generated buffer, guest@0)
+    C live-window: unavailable (guest=none, in-window=no, sz=1392)
+
+  ubo r0  guest=0x2164c93d00  bound=0x5b1133e738+0x4b30 sz=192  frozen=False  pool=-
+    A cpu-record : len=192 nz=49/192 (logged nz=49)
+    B gpu-bound  : file=pres_ubo_p3237_r0 len=192 nz=49  diff-vs-A=0
+      ndc matrix: OK  (m0=0.0015625 m5=-0.0027778 m10=-0.0005000)
+    C live-window: off=0x13d00 len=192 nz=49  diff-vs-A=0 diff-vs-B=0
+==============================================================================
+frame 635  probe line 1349  -> pass p3255  lag_capture=0 nvtx=1 nubo=2
+
+  vtx s0  guest=0x2164c93c00  bound=0x5b1133f080+0xa4100 sz=96  frozen=True  pool=1
+    A cpu-record : len=96 nz=32/96 (logged nz=32)
+      quad signature: OK  (diff 0/96 vs ideal quad)
+    B gpu-bound  : file=pres_vtx_p3255_s0 len=96 nz=32  diff-vs-A=0
+      quad signature: OK  (diff 0/96 vs ideal quad)
+    C live-window: off=0x13c00 len=96 nz=32  diff-vs-A=0 diff-vs-B=0
+
+  ubo r-1  guest=0x0  bound=0x5b1133e588+0xd20 sz=1392  frozen=False  pool=-
+    A cpu-record : len=0 nz=0/192 (logged nz=0)
+    B gpu-bound  : file=pres_ubo_p3255_r-1 len=256 nz=28  diff-vs-A=len mismatch
+      ndc matrix: n/a (RB_SUPPORT generated buffer, guest@0)
+    C live-window: unavailable (guest=none, in-window=no, sz=1392)
+
+  ubo r0  guest=0x2164c93d00  bound=0x5b1133c218+0x4b30 sz=192  frozen=False  pool=-
+    A cpu-record : len=192 nz=49/192 (logged nz=49)
+    B gpu-bound  : file=pres_ubo_p3255_r0 len=192 nz=49  diff-vs-A=0
+      ndc matrix: OK  (m0=0.0015625 m5=-0.0027778 m10=-0.0005000)
+    C live-window: off=0x13d00 len=192 nz=49  diff-vs-A=0 diff-vs-B=0
+==============================================================================
+frame 636  probe line 1884  -> pass p3273  lag_capture=0 nvtx=1 nubo=2
+
+  vtx s0  guest=0x2164c93c00  bound=0x5b1133cf98+0xa4600 sz=96  frozen=True  pool=1
+    A cpu-record : len=96 nz=32/96 (logged nz=32)
+      quad signature: OK  (diff 0/96 vs ideal quad)
+    B gpu-bound  : file=pres_vtx_p3273_s0 len=96 nz=32  diff-vs-A=0
+      quad signature: OK  (diff 0/96 vs ideal quad)
+    C live-window: off=0x13c00 len=96 nz=32  diff-vs-A=0 diff-vs-B=0
+
+  ubo r-1  guest=0x0  bound=0x5b13ba9078+0xd20 sz=1392  frozen=False  pool=-
+    A cpu-record : len=0 nz=0/192 (logged nz=0)
+    B gpu-bound  : file=pres_ubo_p3273_r-1 len=256 nz=28  diff-vs-A=len mismatch
+      ndc matrix: n/a (RB_SUPPORT generated buffer, guest@0)
+    C live-window: unavailable (guest=none, in-window=no, sz=1392)
+
+  ubo r0  guest=0x2164c93d00  bound=0x5b1133d070+0x4b30 sz=192  frozen=False  pool=-
+    A cpu-record : len=192 nz=49/192 (logged nz=49)
+    B gpu-bound  : file=pres_ubo_p3273_r0 len=192 nz=49  diff-vs-A=0
+      ndc matrix: OK  (m0=0.0015625 m5=-0.0027778 m10=-0.0005000)
+    C live-window: off=0x13d00 len=192 nz=49  diff-vs-A=0 diff-vs-B=0
+
+done

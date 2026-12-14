@@ -1,0 +1,47 @@
+# Local Python
+__pycache__/
+*.pyc
+
+# DevEco / hvigor
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+
+# Game material and build output: never commit or publish
+/prepared/
+/artifacts/
+/inputs/
+*.nsp
+*.nsz
+*.xci
+*.xcz
+prod.keys
+title.keys
+exefs/
+romfs/
+romfs.bin
+*.nso
+*.npdm
+*.bfttf
+*.hap
+*.so
+*.a
+/entry/libs/
+
+# Signing material and machine-local values
+/build-profile.json5
+/signing/
+*.p12
+*.p7b
+*.cer
+local.ohos.env
+local.ohos.ps1

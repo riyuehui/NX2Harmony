@@ -1,0 +1,112 @@
+13	== uniform difference verdicts (ordinal-paired, vs uniform only) ==
+20	== per report ==
+22	F274  (273  )   1        0       0      0     none                   none
+23	F274  (275  )   3        2       0      0     -57                    p5+0/-1;p6+0/-3
+24	F276  (275  )   1        0       0      0     none                   none
+25	F304  (305  )   0        0       0      0     none                   none
+26	F305  (306  )   7       12       0      0     none                   none
+27	F306  (307  )   5        9       0      0     +34                    none
+28	F435  (436  )   0        0       0      0     none                   none
+29	F436  (437  )   2        2       0      0     none                   p2+1/-0
+30	F437  (438  )   0        0       0      0     none                   none
+31	F445  (450  )   2        4       0      0     none                   p2+0/-1
+32	F666  (670  )   3        6       0      0     none                   none
+33	F779  (780  )   1        0       0      0     none                   none
+34	F779  (780  )   1        0       0      0     none                   none
+35	F819  (820  )   1        0       0      0     none                   none
+36	F819  (820  )   1        0       0      0     none                   none
+37	F820  (821  )   1        0       0      0     none                   none
+38	F821  (822  )   1        0       0      0     none                   none
+39	F821  (822  )   1        0       0      0     none                   none
+40	F850  (849  )   1        0       0      0     none                   none
+41	F850  (851  )   1        0       0      0     none                   none
+42	F850  (851  )   1        0       0      0     none                   none
+43	F851  (852  )   1        0       0      0     none                   none
+44	F924  (925  )   1        0       0      0     none                   none
+45	F1131 (1130 )   5        0       3      0     +6                     p2+1/-0
+46	F1141 (1140 )   5        0       3      0     none                   p2+0/-1
+47	F1143 (1142 )   3        1       1      0     -245                   p2+0/-10
+48	F1526 (1525 )   5        6       0      0     none                   none
+49	F1528 (1527 )   1        0       0      0     none                   none
+50	F3764 (3765 )   1        0       0      0     none                   none
+51	F7388 (7387 )   2        0       1      0     none                   none
+52	F7444 (7443 )   2        0       1      0     none                   none
+53	F7468 (7467 )   2        0       1      0     none                   none
+54	F8070 (8071 )   1        0       0      0     none                   none
+55	F8072 (8073 )   1        0       0      0     none                   none
+56	F8233 (8235 )   4        0       4      0     +1                     none
+57	F8362 (8363 )   1        0       0      0     none                   none
+58	F10099(10100)   1        0       0      0     none                   none
+59	F11496(11497)   1        0       0      0     none                   none
+60	F11606(11607)   6       24       0      0     -1                     none
+61	F11712(11713)   1        0       0      0     none                   none
+62	F13702(13704)   1        0       0      0     none                   none
+64	reports with >=1 CONSUMED uniform difference: 9 / 41
+65	reports with >=1 UNKNOWN-VS difference:       0 / 41
+67	== CONSUMED differences in detail ==
+68	F274 vs F275 pass 5(g5) draws 3/3 out xinf | vs uniform 0 #0 addr 0x2164c84f00/0x2164c84f00
+72	F274 vs F275 pass 5(g5) draws 3/3 out xinf | vs uniform 0 #1 addr 0x2164c85000/0x2164c85000
+75	F305 vs F306 pass 2(g2) draws 653/653 out x1.62 | vs uniform 0 #0 addr 0x2164c84400/0x2164c84400
+80	F305 vs F306 pass 2(g2) draws 653/653 out x1.62 | vs uniform 0 #1 addr 0x2164c84600/0x2164c84600
+85	F305 vs F306 pass 3(g3) draws 652/652 out x1.45 | vs uniform 0 #1 addr 0x2164c84a00/0x2164c84a00
+90	F305 vs F306 pass 4(g4) draws 3/3 out x1.35 | vs uniform 0 #1 addr 0x2164c84e00/0x2164c84e00
+95	F305 vs F306 pass 5(g5) draws 123/123 out x2.38 | vs uniform 0 #1 addr 0x2164c85200/0x2164c85200
+98	F305 vs F306 pass 7(g7) draws 123/123 out x883.00 | vs uniform 0 #1 addr 0x2164c85800/0x2164c85800
+101	F305 vs F306 pass 8(g8) draws 39/39 out x1.35 | vs uniform 0 #1 addr 0x2164c85c00/0x2164c85c00
+107	F305 vs F306 pass 8(g8) draws 39/39 out x1.35 | vs uniform 0 #2 addr 0x2164c85e00/0x2164c85e00
+113	F305 vs F306 pass 8(g8) draws 39/39 out x1.35 | vs uniform 0 #3 addr 0x2164c86000/0x2164c86000
+116	F305 vs F306 pass 8(g8) draws 39/39 out x1.35 | vs uniform 0 #4 addr 0x2164c86200/0x2164c86200
+119	F305 vs F306 pass 8(g8) draws 39/39 out x1.35 | vs uniform 1 #0 addr 0x2164c85d00/0x2164c85d00
+122	F305 vs F306 pass 8(g8) draws 39/39 out x1.35 | vs uniform 1 #1 addr 0x2164c85f00/0x2164c85f00
+125	F306 vs F307 pass 3(g3) draws 652/652 out x1.58 | vs uniform 0 #1 addr 0x2164c84a00/0x2164c84a00
+130	F306 vs F307 pass 4(g4) draws 3/3 out x1.51 | vs uniform 0 #1 addr 0x2164c84e00/0x2164c84e00
+135	F306 vs F307 pass 5(g5) draws 123/123 out x12.65 | vs uniform 0 #1 addr 0x2164c85200/0x2164c85200
+138	F306 vs F307 pass 8(g8) draws 39/5 out x1.52 | vs uniform 0 #1 addr 0x2164c85c00/0x2164c85c00
+145	F306 vs F307 pass 8(g8) draws 39/5 out x1.52 | vs uniform 0 #2 addr 0x2164c85e00/0x2164c85e00
+152	F306 vs F307 pass 8(g8) draws 39/5 out x1.52 | vs uniform 0 #3 addr 0x2164c86000/0x2164c88e00
+162	F306 vs F307 pass 8(g8) draws 39/5 out x1.52 | vs uniform 0 #4 addr 0x2164c86200/0x2164c88f00
+172	F306 vs F307 pass 8(g8) draws 39/5 out x1.52 | vs uniform 1 #0 addr 0x2164c85d00/0x2164c85d00
+177	F306 vs F307 pass 8(g8) draws 39/5 out x1.52 | vs uniform 1 #1 addr 0x2164c85f00/0x2164c85f00
+182	F436 vs F437 pass 2(g2) draws 2/2 out x0.31 | vs uniform 0 #0 addr 0x2164c84400/0x2164c84400
+187	F436 vs F437 pass 5(g5) draws 123/123 out x3.28 | vs uniform 0 #1 addr 0x2164c84e00/0x2164c84e00
+192	F445 vs F450 pass 2(g2) draws 5/5 out x0.00 | vs uniform 0 #0 addr 0x2164c84400/0x2164c84400
+196	F445 vs F450 pass 2(g2) draws 5/5 out x0.00 | vs uniform 0 #1 addr 0x2164c84600/0x2164c84600
+199	F445 vs F450 pass 2(g2) draws 5/5 out x0.00 | vs uniform 0 #2 addr 0x2164c84800/0x2164c84800
+202	F445 vs F450 pass 2(g2) draws 5/5 out x0.00 | vs uniform 1 #0 addr 0x2164c84500/0x2164c84500
+207	F666 vs F670 pass 2(g2) draws 208/208 out x0.00 | vs uniform 0 #1 addr 0x2164c84500/0x2164c84500
+211	F666 vs F670 pass 2(g2) draws 208/208 out x0.00 | vs uniform 0 #2 addr 0x2164c84700/0x2164c84700
+214	F666 vs F670 pass 2(g2) draws 208/208 out x0.00 | vs uniform 0 #3 addr 0x2164c84900/0x2164c84900
+218	F666 vs F670 pass 2(g2) draws 208/208 out x0.00 | vs uniform 0 #4 addr 0x2164c84b00/0x2164c84b00
+222	F666 vs F670 pass 2(g2) draws 208/208 out x0.00 | vs uniform 0 #5 addr 0x2164c84d00/0x2164c84d00
+226	F666 vs F670 pass 2(g2) draws 208/208 out x0.00 | vs uniform 0 #6 addr 0x2164c84f00/0x2164c84f00
+230	F1143 vs F1142 pass 2(g3) draws 1/246 out x0.05 | vs uniform 0 #0 addr 0x2164c84400/0x2164c84500
+240	F1526 vs F1525 pass 8(g8) draws 23/23 out x2.29 | vs uniform 0 #0 addr 0x2164c8e100/0x2164c8c900
+250	F1526 vs F1525 pass 8(g8) draws 23/23 out x2.29 | vs uniform 0 #1 addr 0x2164c8e900/0x2164c8d100
+260	F1526 vs F1525 pass 8(g8) draws 23/23 out x2.29 | vs uniform 0 #2 addr 0x2164c8eb00/0x2164c8d300
+270	F1526 vs F1525 pass 8(g8) draws 23/23 out x2.29 | vs uniform 0 #3 addr 0x2164c8ed00/0x2164c8d500
+280	F1526 vs F1525 pass 8(g8) draws 23/23 out x2.29 | vs uniform 0 #4 addr 0x2164c8ef00/0x2164c8d700
+290	F1526 vs F1525 pass 8(g8) draws 23/23 out x2.29 | vs uniform 0 #5 addr 0x2164c8f100/0x2164c8d900
+300	F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #0 addr 0x2164c86600/0x2164c86600
+306	F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #1 addr 0x2164c86700/0x2164c86700
+312	F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #2 addr 0x2164c86800/0x2164c86800
+319	F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #3 addr 0x2164c87000/0x2164c87000
+326	F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #4 addr 0x2164c87800/0x2164c87800
+332	F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #5 addr 0x2164c88000/0x2164c88000
+338	F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #6 addr 0x2164c88800/0x2164c88800
+344	F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #7 addr 0x2164c88a00/0x2164c88a00
+350	F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #8 addr 0x2164c88b00/0x2164c88b00
+356	F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #9 addr 0x2164c88c00/0x2164c88c00
+362	F11606 vs F11607 pass 8(g8) draws 49/49 out x0.29 | vs uniform 0 #0 addr 0x2164c93100/0x2164c93100
+368	F11606 vs F11607 pass 8(g8) draws 49/49 out x0.29 | vs uniform 0 #1 addr 0x2164c93900/0x2164c93900
+374	F11606 vs F11607 pass 8(g8) draws 49/49 out x0.29 | vs uniform 0 #2 addr 0x2164c93b00/0x2164c93b00
+380	F11606 vs F11607 pass 8(g8) draws 49/49 out x0.29 | vs uniform 0 #3 addr 0x2164c93d00/0x2164c93d00
+386	F11606 vs F11607 pass 8(g8) draws 49/49 out x0.29 | vs uniform 0 #4 addr 0x2164c93f00/0x2164c93f00
+392	F11606 vs F11607 pass 8(g8) draws 49/49 out x0.29 | vs uniform 0 #5 addr 0x2164c94100/0x2164c94100
+398	F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #0 addr 0x2164c96800/0x2164c96800
+403	F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #1 addr 0x2164c96900/0x2164c96900
+408	F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #2 addr 0x2164c96b00/0x2164c96b00
+413	F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #3 addr 0x2164c96c00/0x2164c96c00
+418	F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #4 addr 0x2164c96e00/0x2164c96e00
+423	F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #5 addr 0x2164c96f00/0x2164c96f00
+428	F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #6 addr 0x2164c97200/0x2164c97200
+433	F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #7 addr 0x2164c97300/0x2164c97300

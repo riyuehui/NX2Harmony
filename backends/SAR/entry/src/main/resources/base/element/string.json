@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "十三机兵防卫圈 原生运行"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "十三机兵防卫圈"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "十三机兵防卫圈"
+    },
+    {
+      "name": "app_name",
+      "value": "十三机兵防卫圈"
+    }
+  ]
+}

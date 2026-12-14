@@ -1,0 +1,25 @@
+python : D:\server\NX2Harmony\NX2Harmony\backends\SAR\.temp\sar-passdump-01\wedge_robust.py:14: DeprecationWarning: Ima
+ge.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+At line:16 char:105
++ ... p-01"; Push-Location $loc; $out = python wedge_robust.py 2>&1 | Out-S ...
++                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\server\NX2Ha...d_data instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  return im.size, list(im.getdata())
+=== frame 335 ===
+  content rect 646x364 (aspect 1.7747, 1280/720 = 1.7778)
+  scanlines used: 329
+  Theil-Sen boundary: first_x = 1.7778 * y_content + -0.22
+  inliers within 6 px: 203 / 329 (61.7%)
+  normalized slope (dx/cw)/(dy/ch) = 1.0017   [1.0 = exact main diagonal]
+  boundary x at content top (y=0): -0.2 px ; at bottom (y=363): 645.1 px [expect 0 and 646]
+
+=== frame 448 ===
+  content rect 646x364 (aspect 1.7747, 1280/720 = 1.7778)
+  scanlines used: 300
+  Theil-Sen boundary: first_x = 1.7416 * y_content + 0.60
+  inliers within 6 px: 131 / 300 (43.7%)
+  normalized slope (dx/cw)/(dy/ch) = 0.9813   [1.0 = exact main diagonal]
+  boundary x at content top (y=0): 0.6 px ; at bottom (y=363): 632.8 px [expect 0 and 646]
+

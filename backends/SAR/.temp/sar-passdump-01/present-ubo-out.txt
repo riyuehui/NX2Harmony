@@ -1,0 +1,45 @@
+frames: [269, 270, 271, 272, 273]
+  frame 269: 6 passes, 367 draw lines attributed
+  frame 270: 6 passes, 367 draw lines attributed
+  frame 271: 8 passes, 515 draw lines attributed
+  frame 272: 8 passes, 516 draw lines attributed
+  frame 273: 8 passes, 514 draw lines attributed
+
+=== present pass (1920x1080) per frame ===
+ frame 269 p1126: header draws 1, attributed 1
+    vs e80556c390d8a563  vp 0,0 1280x720
+    ft0=0x10000100 fmt=0x25 1280x720 target=1 @0x20ff8a0000
+    u0.0 @0x2164c8cf00 +192
+ frame 270 p1132: header draws 1, attributed 1
+    vs e80556c390d8a563  vp 0,0 1280x720
+    ft0=0x10000100 fmt=0x25 1280x720 target=1 @0x20ff8a0000
+    u0.0 @0x2164c8cf00 +192
+ frame 271 p1140: header draws 1, attributed 1
+    vs e80556c390d8a563  vp 0,0 1280x720
+    ft0=0x10000100 fmt=0x25 1280x720 target=1 @0x20ff8a0000
+    u0.0 @0x2164c8d500 +192
+ frame 272 p1148: header draws 1, attributed 1
+    vs e80556c390d8a563  vp 0,0 1280x720
+    ft0=0x10000100 fmt=0x25 1280x720 target=1 @0x20ff8a0000
+    u0.0 @0x2164c8d700 +192
+ frame 273 p1156: header draws 1, attributed 1
+    vs e80556c390d8a563  vp 0,0 1280x720
+    ft0=0x10000100 fmt=0x25 1280x720 target=1 @0x20ff8a0000
+    u0.0 @0x2164c8d700 +192
+
+=== present uniform bytes (each frame's own address) ===
+ frame 269 p1126 u0.0 @0x2164c8cf00:
+    f32 0.0015625 0 0 0 0 -0.0027778 0 0 0 0 -0.0005 0 -1 1 0.5 1
+    ... 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ frame 270 p1132 u0.0 @0x2164c8cf00:
+    f32 0.0015625 0 0 0 0 -0.0027778 0 0 0 0 -0.0005 0 -1 1 0.5 1
+    ... 1 1 1 1 1 1 1 0 0 0 0 0 0.00078125 0.0013889 0 0
+ frame 271 p1140 u0.0 @0x2164c8d500:
+    f32 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    ... 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ frame 272 p1148 u0.0 @0x2164c8d700:
+    f32 0.0015625 0 0 0 0 -0.0027778 0 0 0 0 -0.0005 0 -1 1 0.5 1
+    ... 1 1 1 1 1 1 1 0 0 0 0 0 0.00078125 0.0013889 0 0
+ frame 273 p1156 u0.0 @0x2164c8d700:
+    f32 0.0015625 0 0 0 0 -0.0027778 0 0 0 0 -0.0005 0 -1 1 0.5 1
+    ... 1 1 1 1 1 1 1 0 0 0 0 0 0.00078125 0.0013889 0 0

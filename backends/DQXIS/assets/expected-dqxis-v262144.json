@@ -1,0 +1,114 @@
+{
+  "title": "01006C300E9F0000",
+  "name": "DRAGON QUEST XI S",
+  "version": "v262144",
+  "display_version": "1.0.4",
+  "sdk": "7.3.2",
+  "note": "Identities of the player's DRAGON QUEST XI S 1.0.4 (v262144, US release with Simplified / Traditional Chinese) code modules, checked before every rewrite. The card is a combined image (\"1G+1U+5D\"): the base Program NCA (no BKTR section) and the update's (BKTR); the update's Program NCA keeps the base title ID, so it is picked by its BKTR section, never by title. native-harmonyos/dqxis/inspect_xci_dqxis.py records the exact SHA-256 of every ExeFS file in prepared/dqxis/base|update/extraction-manifest.json. Unreal Engine 4.18.3 (JackGame) + PhysX 3.4.0, Switch 1 / NVN1, NintendoSDK 7.3.2 (the modules' SDK MW strings). Three code modules: main, subsdk0 (NintendoSDK_movie, the WebM cutscenes) and sdk. The update patches main and main.npdm only; rtld, sdk and subsdk0 are byte-identical to the base. The RomFS holds legacy v4 UE4 paks (pakchunk0/1-Switch.pak, LZ5-compressed; the update adds *_0_P.pak); its merged size and hash are recorded in the romfs block below. The card carries no system-update NCAs (update partition: 0), so shared fonts cannot come from this card. build_id is NSO header 0x40-0x50 (16 bytes, what the rewrite scripts compare). rewritten_sha256 is recorded by the first verified rewrite (--record) and checked afterwards.",
+  "program_nca": {
+    "base": "ef314b68ae00a7f5302b85bfe8f54cfa.nca",
+    "update": "2d90efd2bcd91c4b671bca04c84f5d57.nca"
+  },
+  "modules": [
+    "main",
+    "subsdk0",
+    "sdk"
+  ],
+  "build_id": {
+    "main": "1719aabfa5eae42b132b65770b871288",
+    "subsdk0": "93ff8252d975adf07230cb86c83301c5",
+    "sdk": "fcf93a41b08c5193a1410d262602dc62",
+    "rtld": "39e10c07096696c9c4e228496c4bc44d"
+  },
+  "exefs_sha256": {
+    "main": "6cfc483e990759dc3ed7e0255df620b4574e0544ee4131891e75f4b9a6c864bc",
+    "main.npdm": "8129879266a9cda6ae761a8c643f9ddbf702a25040ae8b09aec79cd6a643450a",
+    "rtld": "e893e12a4199b0c2c15775bf03f58987fa6227923ba8a04832aabf2352d2b1b7",
+    "sdk": "754cf4b581d749fbe3d457cf66497b141ef994cf592d247919d64a37dcc30d27",
+    "subsdk0": "d22d98656a19be240b554e7db8d69126d6427232521238d665aec3509087f2cf"
+  },
+  "base_exefs_sha256": {
+    "main": "55424375bbbb4150b54b95c0f868df3fc88614200925361530c379dd3a27bcaf",
+    "main.npdm": "6512da44c100ea18f0470088838e707c4ecc19398025a7d8b999e2276e9e2eb9",
+    "rtld": "e893e12a4199b0c2c15775bf03f58987fa6227923ba8a04832aabf2352d2b1b7",
+    "sdk": "754cf4b581d749fbe3d457cf66497b141ef994cf592d247919d64a37dcc30d27",
+    "subsdk0": "d22d98656a19be240b554e7db8d69126d6427232521238d665aec3509087f2cf"
+  },
+  "npdm": {
+    "name": "JackGame",
+    "flags": "0x17",
+    "address_space": "39-bit",
+    "system_resource_size": 16777216,
+    "main_thread_priority": 44,
+    "main_thread_core": 0,
+    "main_thread_stack_size": 65536,
+    "program_id": "01006C300E9F0000"
+  },
+  "memory": {
+    "note": "Virtual-address memory (system_resource_size non-zero: IsVirtualAddressMemoryEnabled), no SetHeapSize. Layout: 256 MB front + 4.375 GB alias + 256 MB stack + 128 MB heap region. The UE engine region (16 GB default) is cut to 4.06 GB at main+0x177bbe4 (OBS_UE_REGION, ue_region.py); SDK node regions trimmed at sdk+0x32c460/0x32c500 and sdk+0x32c664/0x32c66c/0x32c670 (sdk_patches.py). No TOTK_ALLOC_BIG_ALIGN (that is the Vanillaware ring-heap rule).",
+    "mem_reserve": "0x140000000",
+    "mem_alias": "0x118000000",
+    "mem_stack": "0x10000000",
+    "app_pool": "0xCD500000",
+    "heap": "none (virtual address memory)",
+    "alloc_big_align": false
+  },
+  "image": {
+    "main": {
+      "text": 78383952,
+      "rodata": 35606656,
+      "data": 11834312,
+      "bss": 23399480,
+      "size": 149229568
+    },
+    "subsdk0": {
+      "text": 3617456,
+      "rodata": 2468096,
+      "data": 201912,
+      "bss": 1166152,
+      "size": 7458816
+    },
+    "sdk": {
+      "text": 5429376,
+      "rodata": 6824304,
+      "data": 403880,
+      "bss": 788056,
+      "size": 13451264
+    }
+  },
+  "romfs": {
+    "note": "The merged RomFS (merge_xci_dqxis.py: base + update BKTR, six IVFC levels verified). 59 files, four legacy v4 UE4 paks (pakchunk0/1-Switch.pak and the update's *_0_P.pak), LZ5-compressed; the shaders are NVN1 control/code pairs inline in those paks' files, decoded on the PC by the game's own LZ5_decompress_safe under unicorn (dqxis/lz5_serve.py). Checked by dqxis_seed.py gate 1.",
+    "romfs_sha256": "9d5ae95f0fdeb37fcf2ccdd77712030cc05cf53ae6db4125228c5dc15eb8e9a2",
+    "romfs_size": 14826207436,
+    "index_sha256": "52b9b7f6845de68f9fbebd34c59af5c16260935e5f71752c98d76dc26e3b05eb",
+    "files": 59
+  },
+  "rewritten_sha256": {
+    "main.patched.bin": "68459dbddc06ffdaf5dec5e14417f3d262ee48f84dbc644219914ae0b938ea71",
+    "subsdk0.patched.bin": "f5bc35332258bd850f2137c7953916dad47bd5f3ce67e5d208a1b31336c6c8da",
+    "sdk.patched.bin": "d950b6f1af7690231fe17e6db77d26dabf9dbf565b04774c11d7fbc605f117dd"
+  },
+  "shaders": {
+    "note": "Every NVN1 shader of the merged RomFS's four legacy v4 UE4 paks, walked by dqxis_seed.py S1 (dqxis_inventory_in_container.py: uepak/shader_split over the game's own LZ5_decompress_safe under unicorn). keys/by_stage are the unique runtime keys (sha256 of control+code), records the inline records before deduplication. sorted_keys_sha256 hashes those 64-hex runtime keys and sorted_prefix16_sha256 their 16-hex control-key prefixes, both in sorted order, one per line with a trailing newline (dqxis_seed.py keys_sha, what gate 3 compares). probe_prefix16_sha256 is the same prefix set hashed by the earlier independent probe walk, whose formula joined with newlines and no trailing one: a different value for the same key set, kept as the cross-walk evidence, not a gate. Checked by gate 3 against the walk, and gate 9 against nxnative's dm/games/01006C300E9F0000/shader_map.tsv.",
+    "keys": 38892,
+    "records": 237445,
+    "by_stage": {
+      "cs": 234,
+      "gs": 23,
+      "ps": 33981,
+      "vs": 4654
+    },
+    "sorted_keys_sha256": "943328a51a6de7443715b8c89d11ac11d1b872e2131f4e178429313c09e3a2aa",
+    "sorted_prefix16_sha256": "1f72084641c397953d29d9843c9f4cba0d965d7ff3bb77f63704110b102fea4f",
+    "probe_prefix16_sha256": "a42e590cb1c685c57024a22da7b43e36c19ca9f73597ef45c7208a27b27c3312",
+    "control_bytes": 333558552,
+    "code_bytes": 149755136,
+    "refused": 26,
+    "planned_stages": [
+      "vs",
+      "ps",
+      "cs"
+    ],
+    "geometry_excluded": 23
+  }
+}

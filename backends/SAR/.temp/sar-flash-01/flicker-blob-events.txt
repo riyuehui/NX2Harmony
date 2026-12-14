@@ -1,0 +1,50 @@
+[nvn-vk] [blob] presented buffers now 2584x1828
+[nvn-vk] [blob] frame 72 not shown: near-white 186 of 55701 samples after 0 in the frame before (1 so far)
+[nvn-vk] [blob] frame 263 not shown: near-white 96 of 55701 samples after 0 in the frame before (2 so far)
+[nvn-vk] [flicker] frame 270: 26 cell(s) spiked (first cell 32: 140 -> 0 -> 138 of 255); saved shots/flicker_000270_{a,b,c}.png
+[nvn-vk] [blob] frame 318 not shown: near-white 7500 of 55701 samples after 0 in the frame before (3 so far)
+[nvn-vk] 【红】[blob] white blob at frame 318: near-white samples 0 -> 7500 -> 0 of 55701; frame 318 / the next: 255 / 255 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] [blob] saved shots/blob_000318.png
+[nvn-vk] [flicker] frame 436: 3 cell(s) spiked (first cell 28: 14 -> 53 -> 14 of 255); saved shots/flicker_000436_{a,b,c}.png
+[nvn-vk] [flicker] frame 437: 3 cell(s) spiked (first cell 70: 68 -> 34 -> 64 of 255); saved shots/flicker_000437_{a,b,c}.png
+[nvn-vk] [flicker] frame 438: 3 cell(s) spiked (first cell 19: 7 -> 35 -> 1 of 255); saved shots/flicker_000438_{a,b,c}.png
+[nvn-vk] [blob] frame 447 not shown: near-white 372 of 55701 samples after 0 in the frame before (4 so far)
+[nvn-vk] [blob] frame 450 not shown: near-white 3257 of 55701 samples after 804 in the frame before (5 so far)
+[nvn-vk] [blob] frame 666 not shown: near-white 830 of 55701 samples after 12 in the frame before (6 so far)
+[nvn-vk] [flicker] frame 707: 5 cell(s) spiked (first cell 55: 68 -> 0 -> 67 of 255); saved shots/flicker_000707_{a,b,c}.png
+[nvn-vk] [flicker] frame 748: 10 cell(s) spiked (first cell 33: 2 -> 24 -> 9 of 255); saved shots/flicker_000748_{a,b,c}.png
+[nvn-vk] [blob] frame 829 not shown: near-white 6196 of 55701 samples after 0 in the frame before (7 so far)
+[nvn-vk] [blob] frame 850 not shown: near-white 6001 of 55701 samples after 0 in the frame before (8 so far)
+[nvn-vk] 【红】[blob] white blob at frame 850: near-white samples 0 -> 6001 -> 0 of 55701; frame 850 / the next: 476 / 476 draws, 16 / 16 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] [blob] saved shots/blob_000850.png
+[nvn-vk] [blob] frame 1076 not shown: near-white 352 of 55701 samples after 0 in the frame before (9 so far)
+[nvn-vk] 【红】[blob] white blob at frame 1076: near-white samples 0 -> 352 -> 0 of 55701; frame 1076 / the next: 521 / 520 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] [blob] saved shots/blob_001076.png
+[nvn-vk] [blob] frame 1078 not shown: near-white 352 of 55701 samples after 0 in the frame before (10 so far)
+[nvn-vk] [blob] frame 1111 not shown: near-white 374 of 55701 samples after 0 in the frame before (11 so far)
+[nvn-vk] 【红】[blob] white blob at frame 1111: near-white samples 0 -> 374 -> 0 of 55701; frame 1111 / the next: 521 / 520 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] [blob] frame 1113 not shown: near-white 374 of 55701 samples after 0 in the frame before (12 so far)
+[nvn-vk] 【红】[blob] white blob at frame 1113: near-white samples 0 -> 374 -> 0 of 55701; frame 1113 / the next: 520 / 519 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] [blob] frame 1115 not shown: near-white 374 of 55701 samples after 0 in the frame before (13 so far)
+[nvn-vk] 【红】[blob] white blob at frame 1115: near-white samples 0 -> 374 -> 0 of 55701; frame 1115 / the next: 518 / 518 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] [blob] frame 1178 not shown: near-white 313 of 55701 samples after 0 in the frame before (14 so far)
+[nvn-vk] 【红】[blob] white blob at frame 1178: near-white samples 0 -> 313 -> 0 of 55701; frame 1178 / the next: 514 / 515 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] [blob] frame 1180 not shown: near-white 314 of 55701 samples after 0 in the frame before (15 so far)
+[nvn-vk] [blob] frame 1214 not shown: near-white 210 of 55701 samples after 0 in the frame before (16 so far)
+[nvn-vk] [blob] frame 1242 not shown: near-white 402 of 55701 samples after 0 in the frame before (17 so far)
+[nvn-vk] 【红】[blob] white blob at frame 1242: near-white samples 0 -> 402 -> 1 of 55701; frame 1242 / the next: 514 / 515 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] [blob] frame 1250 not shown: near-white 417 of 55701 samples after 0 in the frame before (18 so far)
+[nvn-vk] [blob] frame 1285 not shown: near-white 237 of 55701 samples after 0 in the frame before (19 so far)
+[nvn-vk] 【红】[blob] white blob at frame 1285: near-white samples 0 -> 237 -> 0 of 55701; frame 1285 / the next: 516 / 515 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] [blob] frame 1287 not shown: near-white 217 of 55701 samples after 0 in the frame before (20 so far)
+[nvn-vk] 【红】[blob] white blob at frame 1414: near-white samples 0 -> 62 -> 0 of 55701; frame 1414 / the next: 522 / 521 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] 【红】[blob] white blob at frame 1416: near-white samples 0 -> 62 -> 0 of 55701; frame 1416 / the next: 521 / 522 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] 【红】[blob] white blob at frame 1418: near-white samples 0 -> 62 -> 0 of 55701; frame 1418 / the next: 522 / 522 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] 【红】[blob] white blob at frame 1446: near-white samples 0 -> 541 -> 76 of 55701; frame 1446 / the next: 522 / 522 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] 【红】[blob] white blob at frame 1462: near-white samples 0 -> 174 -> 0 of 55701; frame 1462 / the next: 519 / 519 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] 【红】[blob] white blob at frame 1464: near-white samples 0 -> 174 -> 0 of 55701; frame 1464 / the next: 519 / 519 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] 【红】[blob] white blob at frame 1466: near-white samples 0 -> 174 -> 0 of 55701; frame 1466 / the next: 519 / 519 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] 【红】[blob] white blob at frame 1468: near-white samples 0 -> 174 -> 0 of 55701; frame 1468 / the next: 519 / 519 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] 【红】[blob] white blob at frame 1470: near-white samples 0 -> 174 -> 0 of 55701; frame 1470 / the next: 519 / 519 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] 【红】[blob] white blob at frame 1472: near-white samples 0 -> 174 -> 0 of 55701; frame 1472 / the next: 519 / 519 draws, 8 / 8 passes, 0 / 0 skipped, 0 / 0 images made, 0 / 0 shared reuses, 0 / 0 uploads, 0 / 0 re-uploads, 0 / 0 swept
+[nvn-vk] [blob] frame 5061 not shown: near-white 128 of 55701 samples after 17 in the frame before (32 so far)

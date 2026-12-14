@@ -1,0 +1,21 @@
+fullscreen 1-draw passes with VS e80556c3: 6
+  frame 407 p0004 1280x720 c0@0x20ff8a0000
+     prim 7 count 4 | inst 1 | blend 0x1 | vp 0,0 1280x720 | vs e80556c390d8a563 | fs 0335ab33d0ca2cc2 | a0=0x22/s0+0/24@0x2164c84a00+0x60(pool | cull 0 | depth test 0
+  frame 407 p0007 1920x1080 c0@0x20fdf50000
+     prim 7 count 4 | inst 1 | blend 0 | vp 0,0 1280x720 | vs e80556c390d8a563 | fs 0335ab33d0ca2cc2 | a0=0x22/s0+0/24@0x2164c89e00+0x60(pool | cull 0 | depth test 0
+  frame 408 p0012 1280x720 c0@0x20ff8a0000
+     prim 7 count 4 | inst 1 | blend 0x1 | vp 0,0 1280x720 | vs e80556c390d8a563 | fs 0335ab33d0ca2cc2 | a0=0x22/s0+0/24@0x2164c84a00+0x60(pool | cull 0 | depth test 0
+  frame 408 p0015 1920x1080 c0@0x20fe7c0000
+     prim 7 count 4 | inst 1 | blend 0 | vp 0,0 1280x720 | vs e80556c390d8a563 | fs 0335ab33d0ca2cc2 | a0=0x22/s0+0/24@0x2164c89e00+0x60(pool | cull 0 | depth test 0
+  frame 409 p0020 1280x720 c0@0x20ff8a0000
+     prim 7 count 4 | inst 1 | blend 0x1 | vp 0,0 1280x720 | vs e80556c390d8a563 | fs 0335ab33d0ca2cc2 | a0=0x22/s0+0/24@0x2164c84a00+0x60(pool | cull 0 | depth test 0
+  frame 409 p0023 1920x1080 c0@0x20fdf50000
+     prim 7 count 4 | inst 1 | blend 0 | vp 0,0 1280x720 | vs e80556c390d8a563 | fs 0335ab33d0ca2cc2 | a0=0x22/s0+0/24@0x2164c89e00+0x60(pool | cull 0 | depth test 0
+
+=== all distinct draw topologies in this index ===
+  prim 6 count 6    vs e45c4956a58b : 738 draws
+  prim 7 count 4    vs e80556c390d8 : 9 draws
+  prim 7 count 4    vs 9d071ac8c1ad : 6 draws
+  prim 6 count 6    vs ca1e8e4dc8ee : 6 draws
+  prim 4 count 360  vs bce015ea3722 : 3 draws
+  prim 4 count 126  vs bce015ea3722 : 3 draws

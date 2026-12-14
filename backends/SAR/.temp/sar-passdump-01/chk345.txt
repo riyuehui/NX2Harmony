@@ -1,0 +1,31 @@
+python : D:\server\NX2Harmony\NX2Harmony\backends\SAR\.temp\sar-passdump-01\chk345.py:10: DeprecationWarning: Image.Ima
+ge.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+At line:39 char:110
++ ... ystem.Text.UTF8Encoding($false))); $o = python chk345.py 2>&1 | Out-S ...
++                                             ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\server\NX2Ha...d_data instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  px=list(im.getdata())
+r345_flicker_000298_a.png size=(462, 316) sha=316a28c6d2ddaea2 mean=(14.16, 32.38, 33.35)
+r345_flicker_000298_b.png size=(462, 316) sha=0660e4f0bf479268 mean=(10.1, 22.1, 22.79)
+r345_flicker_000298_c.png size=(462, 316) sha=d595a8d92a21bdbb mean=(14.16, 32.37, 33.35)
+r345_flicker_000299_a.png size=(462, 316) sha=0660e4f0bf479268 mean=(10.1, 22.1, 22.79)
+r345_flicker_000299_b.png size=(462, 316) sha=d595a8d92a21bdbb mean=(14.16, 32.37, 33.35)
+r345_flicker_000299_c.png size=(462, 316) sha=726b3c2285d3f383 mean=(10.15, 22.09, 22.78)
+
+8_a.png vs 8_b.png : 116798 bytes differ
+8_a.png vs 8_c.png : 584 bytes differ
+8_a.png vs 9_a.png : 116798 bytes differ
+8_a.png vs 9_b.png : 584 bytes differ
+8_a.png vs 9_c.png : 116684 bytes differ
+8_b.png vs 8_c.png : 116765 bytes differ
+8_b.png vs 9_a.png : 0 bytes differ
+8_b.png vs 9_b.png : 116765 bytes differ
+8_b.png vs 9_c.png : 539 bytes differ
+8_c.png vs 9_a.png : 116765 bytes differ
+8_c.png vs 9_b.png : 0 bytes differ
+8_c.png vs 9_c.png : 116732 bytes differ
+9_a.png vs 9_b.png : 116765 bytes differ
+9_a.png vs 9_c.png : 539 bytes differ
+9_b.png vs 9_c.png : 116732 bytes differ

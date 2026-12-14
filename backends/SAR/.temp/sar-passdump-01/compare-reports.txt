@@ -1,0 +1,57 @@
+=== reports found ===
+line   491  flash   291 vs good   292   differing passes: 
+line   494  flash   292 vs good   293   differing passes: 
+line   532  flash   300 vs good   299   differing passes: p3(0.1537/0.1136=1.353x), p6(0.3792/0.2983=1.271x), p7(0.3792/0.2905=1.305x)
+line   707  flash   300 vs good   301   differing passes: p3(0.1537/0.3412=0.450x), p4(0.3018/0.4544=0.664x), p7(0.3792/0.2905=1.305x)
+line   833  flash   300 vs good   301   differing passes: p3(0.1537/0.3412=0.450x), p4(0.3018/0.4544=0.664x), p7(0.3792/0.2905=1.305x)
+line   958  flash   302 vs good   301   differing passes: p5(0.3792/0.2905=1.305x)
+line   997  flash   367 vs good   366   differing passes: 
+line  1024  flash   482 vs good   483   differing passes: 
+line  1030  flash   483 vs good   484   differing passes: p2(0.0062/0.0197=0.315x)
+line  1067  flash   484 vs good   485   differing passes: 
+line  1242  flash   659 vs good   660   differing passes: p3(0.0900/0.0359=2.507x), p4(0.0370/0.0636=0.582x), p5(0.0801/0.0385=2.081x), p6(0.0370/0.0636=0.582x), p7(0.0370/0.0636=0.582x)
+line  1439  flash   663 vs good   667   differing passes: p3(0.0185/0.0000=0.000x), p6(0.0536/0.0311=1.723x), p7(0.0536/0.0311=1.723x)
+line  1554  flash   666 vs good   667   differing passes: p7(0.0230/0.0065=3.538x)
+line  1605  flash   793 vs good   794   differing passes: 
+line  1608  flash   796 vs good   797   differing passes: 
+line  1613  flash   810 vs good   811   differing passes: p3(0.0625/0.0000=0.000x), p5(0.0469/0.0000=0.000x), p7(0.0469/0.0000=0.000x), p9(0.0469/0.0000=0.000x), p10(0.0143/0.0351=0.407x), p12(0.0001/0.0126=0.008x), p14(0.0011/0.0126=0.087x), p16(0.0043/0.0298=0.144x), p17(0.0045/0.0300=0.150x)
+line  2023  flash   813 vs good   814   differing passes: p11(0.1034/0.0000=0.000x), p14(0.0112/0.1131=0.099x), p17(0.0788/0.0493=1.598x)
+line  2216  flash  1015 vs good  1014   differing passes: p5(0.3228/0.1547=2.087x)
+line  2249  flash  1087 vs good  1086   differing passes: p7(0.4164/0.1562=2.666x)
+line  2347  flash  1257 vs good  1258   differing passes: p7(0.5069/0.3616=1.402x)
+line  2380  flash  1322 vs good  1323   differing passes: p5(0.0358/0.1066=0.336x), p7(0.5338/0.3885=1.374x)
+line  2460  flash  1409 vs good  1410   differing passes: p7(0.5553/0.4056=1.369x)
+line  2551  flash  1522 vs good  1523   differing passes: 
+line  2555  flash  1559 vs good  1560   differing passes: p3(0.0154/0.0970=0.159x)
+line  2585  flash  1575 vs good  1562   differing passes: p2(0.4385/0.1270=3.453x), p3(0.4556/0.1295=3.518x)
+line  3691  flash  6719 vs good  6718   differing passes: p2(0.5256/0.2526=2.081x), p4(0.5369/0.2601=2.064x), p6(0.5384/0.2616=2.058x), p8(0.5308/0.2713=1.957x), p9(0.5339/0.2713=1.968x)
+line  3961  flash  6726 vs good  6725   differing passes: p2(0.5268/0.3335=1.580x), p4(0.5376/0.3433=1.566x), p6(0.5391/0.3448=1.564x), p8(0.5317/0.3420=1.555x), p9(0.5348/0.3451=1.550x)
+line  4231  flash  6728 vs good  6727   differing passes: p2(0.5243/0.2561=2.047x), p4(0.5349/0.2571=2.081x), p6(0.5363/0.2586=2.074x), p8(0.5290/0.2683=1.972x), p9(0.5321/0.2683=1.983x)
+line  4501  flash  6733 vs good  6732   differing passes: p2(0.5143/0.3321=1.549x), p4(0.5269/0.3381=1.558x), p6(0.5283/0.3395=1.556x), p8(0.5208/0.3366=1.547x), p9(0.5239/0.3396=1.543x)
+line  4771  flash  6744 vs good  6743   differing passes: p2(0.5280/0.3508=1.505x), p4(0.5400/0.3538=1.526x), p6(0.5414/0.3553=1.524x), p8(0.5345/0.3528=1.515x), p9(0.5375/0.3557=1.511x)
+
+=== group flash frames by identical brightness ===
+brightness 84.6 repeated at frames [300, 302]
+
+=== cross-report uniform signature equality (flash side) ===
+brightness 84.6  comparing frames [300, 302]
+
+=== reads (input textures) per differing pass, flash vs good ===
+frame 300 pass 3: reads SAME
+frame 300 pass 6: reads SAME
+frame 300 pass 7: reads SAME
+frame 300 pass 3: reads SAME
+frame 300 pass 4: reads DIFFER
+   flash: 0x5b130b9d98 s197 1280x720 0x25 from pass 3
+   good : 0x5b130b9d98 s197 1280x720 0x25 from pass 3] [0x5b131e3d98 s898 2048x2048 0x4d not written this frame] [0x5b13b11d48 s897 2048x2048 0x4d not written this frame] [0x5b131f1dc8 s846 2048x2048 0x49 not written this frame] [0x5b13272dc8 s847 2048x2048 0x49 not written this frame
+frame 300 pass 7: reads DIFFER
+   flash: 0x5b1137ed48 s194 1280x720 0x25 from pass 6
+   good : 0x5b1137ed48 s194 1280x720 0x25 from pass 4
+frame 300 pass 3: reads SAME
+frame 300 pass 4: reads DIFFER
+   flash: 0x5b130b9d98 s197 1280x720 0x25 from pass 3
+   good : 0x5b130b9d98 s197 1280x720 0x25 from pass 3] [0x5b131e3d98 s898 2048x2048 0x4d not written this frame] [0x5b13b11d48 s897 2048x2048 0x4d not written this frame] [0x5b131f1dc8 s846 2048x2048 0x49 not written this frame] [0x5b13272dc8 s847 2048x2048 0x49 not written this frame
+frame 300 pass 7: reads DIFFER
+   flash: 0x5b1137ed48 s194 1280x720 0x25 from pass 6
+   good : 0x5b1137ed48 s194 1280x720 0x25 from pass 4
+frame 302 pass 5: reads SAME

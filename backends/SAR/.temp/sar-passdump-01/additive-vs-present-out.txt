@@ -1,0 +1,18 @@
+frame 269:
+  additive   attrs@0x2164c88400 nz=64/96 quad_ok=False  ubo@0x2164c88500 nz=51/192
+  present    attrs@0x2164c8ce00 nz= 8/96 quad_ok=False  ubo@0x2164c8cf00 nz=27/192
+frame 270:
+  additive   attrs@0x2164c88400 nz=64/96 quad_ok=False  ubo@0x2164c88500 nz=51/192
+  present    attrs@0x2164c8ce00 nz=20/96 quad_ok=False  ubo@0x2164c8cf00 nz=49/192
+frame 271:
+  additive1  attrs@0x2164c88400 nz=64/96 quad_ok=False  ubo@0x2164c88500 nz=51/192
+  additive2  attrs@0x2164c88a00 nz=56/96 quad_ok=False  ubo@0x2164c88b00 nz=113/192
+  present    attrs@0x2164c8d400 nz= 0/96 quad_ok=False  ubo@0x2164c8d500 nz= 0/192
+frame 272:
+  additive1  attrs@0x2164c88600 nz=55/96 quad_ok=False  ubo@0x2164c88700 nz=51/192
+  additive2  attrs@0x2164c88c00 nz=64/96 quad_ok=False  ubo@0x2164c88d00 nz=51/192
+  present    attrs@0x2164c8d600 nz=32/96 quad_ok=True   ubo@0x2164c8d700 nz=49/192
+frame 273:
+  additive1  attrs@0x2164c88600 nz=64/96 quad_ok=False  ubo@0x2164c88700 nz=51/192
+  additive2  attrs@0x2164c88c00 nz=64/96 quad_ok=False  ubo@0x2164c88d00 nz=51/192
+  present    attrs@0x2164c8d600 nz=32/96 quad_ok=True   ubo@0x2164c8d700 nz=49/192

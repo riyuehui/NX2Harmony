@@ -1,0 +1,115 @@
+frame 262 (8 passes) vs 261 (8)  delta=0
+    flash: 0x5b135fad48 s897 2048x2048 0x4d not written this frame
+    good: 0x5b135fad48 s897 2048x2048 0x4d not written this frame
+    flash: 0x5b139d6d48 s197 1280x720 0x25 from pass 3
+    good: 0x5b139d6d48 s197 1280x720 0x25 from pass 3
+    flash: 0x5b139d6d48 s197 1280x720 0x25 from pass 5] [0x5b135fad48 s897 2048x2048 0x4d not written this frame] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame
+    good: 0x5b139d6d48 s197 1280x720 0x25 from pass 5] [0x5b135fad48 s897 2048x2048 0x4d not written this frame] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+frame 270 (8 passes) vs 271 (6)  delta=2
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 4
+frame 299 (6 passes) vs 303 (10)  delta=-4
+    flash: 0x5b1163bd98 s898 2048x2048 0x4d not written this frame
+    good: 0x5b1163bd98 s898 2048x2048 0x4d not written this frame
+    flash: 0x5b135fad48 s897 2048x2048 0x4d not written this frame
+    good: 0x5b135fad48 s897 2048x2048 0x4d not written this frame
+    flash: 0x5b139d6d48 s197 1280x720 0x25 from pass 3] [0x5b1163bd98 s898 2048x2048 0x4d not written this frame] [0x5b135fad48 s897 2048x2048 0x4d not written this frame] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame
+    good: 0x5b139d6d48 s197 1280x720 0x25 from pass 3] [0x5b1163bd98 s898 2048x2048 0x4d not written this frame] [0x5b135fad48 s897 2048x2048 0x4d not written this frame
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 4
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 8
+frame 318 (8 passes) vs 319 (8)  delta=0
+    flash: 0x5b1163bd98 s898 2048x2048 0x4d not written this frame
+    good: 0x5b1163bd98 s898 2048x2048 0x4d not written this frame
+    flash: 0x5b139d6d48 s197 1280x720 0x25 from pass 5] [0x5b135fad48 s897 2048x2048 0x4d not written this frame] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame
+    good: 0x5b139d6d48 s197 1280x720 0x25 from pass 5] [0x5b135fad48 s897 2048x2048 0x4d not written this frame] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+frame 446 (4 passes) vs 450 (4)  delta=0
+    flash: 0x5b135fad48 s897 2048x2048 0x4d not written this frame] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame
+    good: 0x5b1163bd98 s898 2048x2048 0x4d not written this frame] [0x5b135fad48 s897 2048x2048 0x4d not written this frame] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 2
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 2
+frame 753 (6 passes) vs 754 (6)  delta=0
+    flash: 0x5b135fad48 s897 2048x2048 0x4d not written this frame
+    good: 0x5b135fad48 s897 2048x2048 0x4d not written this frame
+frame 800 (16 passes) vs 801 (16)  delta=0
+frame 830 (16 passes) vs 829 (16)  delta=0
+    flash: 0x5b1163bd98 s898 2048x2048 0x4d not written this frame
+    good: 0x5b1163bd98 s898 2048x2048 0x4d not written this frame
+frame 850 (16 passes) vs 849 (16)  delta=0
+    flash: 0x5b1163bd98 s898 2048x2048 0x4d not written this frame
+    good: 0x5b1163bd98 s898 2048x2048 0x4d not written this frame
+    flash: 0x5b139d6d48 s197 1280x720 0x25 from pass 13] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame
+    good: 0x5b139d6d48 s197 1280x720 0x25 from pass 13] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 14
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 14
+frame 850 (16 passes) vs 851 (16)  delta=0
+    flash: 0x5b1163bd98 s898 2048x2048 0x4d not written this frame
+    good: 0x5b1163bd98 s898 2048x2048 0x4d not written this frame
+    flash: 0x5b139d6d48 s197 1280x720 0x25 from pass 13] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame
+    good: 0x5b139d6d48 s197 1280x720 0x25 from pass 13] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 14
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 14
+frame 989 (6 passes) vs 988 (6)  delta=0
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 4
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 4
+frame 1035 (8 passes) vs 1036 (8)  delta=0
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+frame 1039 (8 passes) vs 1040 (8)  delta=0
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+frame 1042 (8 passes) vs 1041 (8)  delta=0
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+frame 1076 (8 passes) vs 1077 (8)  delta=0
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+frame 1111 (8 passes) vs 1110 (8)  delta=0
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+frame 1111 (8 passes) vs 1112 (8)  delta=0
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+frame 1113 (8 passes) vs 1114 (8)  delta=0
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+frame 1115 (8 passes) vs 1116 (8)  delta=0
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+frame 1324 (8 passes) vs 1323 (8)  delta=0
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+frame 1403 (8 passes) vs 1402 (8)  delta=0
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 6
+frame 1544 (4 passes) vs 1543 (4)  delta=0
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 2
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 2
+frame 5918 (12 passes) vs 5917 (12)  delta=0
+    flash: 0x5b139d6d48 s197 1280x720 0x25 from pass 3] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame] [0x5b10430cf8 s883 1920x1080 0x25 not written this frame] [0x5b1042d028 s856 2048x2048 0x4d not written this frame] [0x5b145f1258 s887 2048x1024 0x25 not written this frame
+    good: 0x5b139d6d48 s197 1280x720 0x25 from pass 3] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame] [0x5b10430cf8 s883 1920x1080 0x25 not written this frame] [0x5b1042d028 s856 2048x2048 0x4d not written this frame] [0x5b145f1258 s887 2048x1024 0x25 not written this frame
+    flash: 0x5b139d6d48 s197 1280x720 0x25 from pass 5] [0x5b1463dcf8 s850 2048x2048 0x4d not written this frame
+    good: 0x5b139d6d48 s197 1280x720 0x25 from pass 5] [0x5b1463dcf8 s850 2048x2048 0x4d not written this frame
+    flash: 0x5b139d6d48 s197 1280x720 0x25 from pass 7] [0x5b1463dcf8 s850 2048x2048 0x4d not written this frame
+    good: 0x5b139d6d48 s197 1280x720 0x25 from pass 7] [0x5b1463dcf8 s850 2048x2048 0x4d not written this frame
+    flash: 0x5b139d6d48 s197 1280x720 0x25 from pass 9] [0x5b1463dcf8 s850 2048x2048 0x4d not written this frame] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame] [0x5b1042d028 s856 2048x2048 0x4d not written this frame] [0x5b1462da28 s855 1024x1024 0x4d not written this frame
+    good: 0x5b139d6d48 s197 1280x720 0x25 from pass 9] [0x5b1463dcf8 s850 2048x2048 0x4d not written this frame] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame] [0x5b1042d028 s856 2048x2048 0x4d not written this frame] [0x5b1462da28 s855 1024x1024 0x4d not written this frame
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 10
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 10
+frame 5920 (10 passes) vs 5919 (12)  delta=-2
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 8
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 10
+frame 7037 (10 passes) vs 7041 (10)  delta=0
+    flash: 0x5b13effcb8 s891 2048x2048 0x4d not written this frame] [0x5b0ff77a58 s892 1024x1024 0x4d not written this frame] [0x5b0ff77c88 s893 2048x2048 0x4d not written this frame] [0x5b0ff7cac8 s894 1024x1024 0x4d not written this frame] [0x5b1061cc58 s895 1024x1024 0x4d not written this frame] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame] [0x5b10430cf8 s883 1920x1080 0x25 not written this frame] [0x5b1042d028 s856 2048x2048 0x4d not written this frame] [0x5b145f1258 s887 2048x1024 0x25 not written this frame
+    good: 0x5b13effcb8 s891 2048x2048 0x4d not written this frame] [0x5b0ff77a58 s892 1024x1024 0x4d not written this frame] [0x5b0ff77c88 s893 2048x2048 0x4d not written this frame] [0x5b0ff7cac8 s894 1024x1024 0x4d not written this frame] [0x5b1061cc58 s895 1024x1024 0x4d not written this frame] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame] [0x5b10430cf8 s883 1920x1080 0x25 not written this frame] [0x5b1042d028 s856 2048x2048 0x4d not written this frame] [0x5b145f1258 s887 2048x1024 0x25 not written this frame
+    flash: 0x5b139d6d48 s197 1280x720 0x25 from pass 3] [0x5b1463dcf8 s850 2048x2048 0x4d not written this frame
+    good: 0x5b139d6d48 s197 1280x720 0x25 from pass 3] [0x5b1463dcf8 s850 2048x2048 0x4d not written this frame
+    flash: 0x5b139d6d48 s197 1280x720 0x25 from pass 5] [0x5b1463dcf8 s850 2048x2048 0x4d not written this frame
+    good: 0x5b139d6d48 s197 1280x720 0x25 from pass 5] [0x5b1463dcf8 s850 2048x2048 0x4d not written this frame
+    flash: 0x5b139d6d48 s197 1280x720 0x25 from pass 7] [0x5b1463dcf8 s850 2048x2048 0x4d not written this frame] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame] [0x5b1042d028 s856 2048x2048 0x4d not written this frame] [0x5b1462da28 s855 1024x1024 0x4d not written this frame
+    good: 0x5b139d6d48 s197 1280x720 0x25 from pass 7] [0x5b1463dcf8 s850 2048x2048 0x4d not written this frame] [0x5b131bedc8 s846 2048x2048 0x49 not written this frame] [0x5b13077da8 s847 2048x2048 0x49 not written this frame] [0x5b1042d028 s856 2048x2048 0x4d not written this frame] [0x5b1462da28 s855 1024x1024 0x4d not written this frame
+    flash: 0x5b1133fd48 s194 1280x720 0x25 from pass 8
+    good: 0x5b1133fd48 s194 1280x720 0x25 from pass 8

@@ -1,0 +1,46 @@
+total reports: 30
+
+=== present pass (1920x1080, 1 draw) per report ===
+flash  good  | out_flash out_good ratio | serial(f/g) | in_flash in_good | target flash / good
+  300   299 |  0.3792   0.2905  1.305 | 2/1 | 0.3792 0.2905 | 0x5b1162edc8 / 0x5b1137fcd8
+  300   301 |  0.3792   0.2905  1.305 | 2/1 | 0.3792 0.4612 | 0x5b1162edc8 / 0x5b1137fcd8
+  300   301 |  0.3792   0.2905  1.305 | 2/1 | 0.3792 0.4612 | 0x5b1162edc8 / 0x5b1137fcd8
+  302   301 |  0.3792   0.2905  1.305 | 2/1 | 0.4557 0.4612 | 0x5b1162edc8 / 0x5b1137fcd8
+  659   660 |  0.0370   0.0636  0.582 | 1/2 | 0.0370 0.0636 | 0x5b1137fcd8 / 0x5b1162edc8
+  663   667 |  0.0536   0.0311  1.723 | 1/1 | 0.0536 0.0311 | 0x5b1137fcd8 / 0x5b1137fcd8
+  810   811 |  0.0045   0.0300  0.150 | 2/1 | 0.0045 0.0300 | 0x5b1162edc8 / 0x5b1137fcd8
+  813   814 |  0.0788   0.0493  1.598 | 1/2 | 0.0788 0.1147 | 0x5b1137fcd8 / 0x5b1162edc8
+ 1015  1014 |  0.3228   0.1547  2.087 | 1/2 | 0.3228 0.3198 | 0x5b1137fcd8 / 0x5b1162edc8
+ 1087  1086 |  0.4164   0.1562  2.666 | 1/2 | 0.5693 0.5683 | 0x5b1137fcd8 / 0x5b1162edc8
+ 1257  1258 |  0.5069   0.3616  1.402 | 1/2 | 0.5069 0.5077 | 0x5b1137fcd8 / 0x5b1162edc8
+ 1322  1323 |  0.5338   0.3885  1.374 | 2/1 | 0.5338 0.5375 | 0x5b1162edc8 / 0x5b1137fcd8
+ 1409  1410 |  0.5553   0.4056  1.369 | 1/2 | 0.5553 0.5563 | 0x5b1137fcd8 / 0x5b1162edc8
+ 1559  1560 |  0.0154   0.0970  0.159 | 1/2 | 0.0846 0.0970 | 0x5b1137fcd8 / 0x5b1162edc8
+ 1575  1562 |  0.4556   0.1295  3.518 | 1/2 | 0.4556 0.1295 | 0x5b1137fcd8 / 0x5b1162edc8
+ 6719  6718 |  0.5339   0.2713  1.968 | 1/2 | 0.5339 0.2713 | 0x5b1137fcd8 / 0x5b1162edc8
+ 6726  6725 |  0.5348   0.3451  1.550 | 2/1 | 0.5348 0.3451 | 0x5b1162edc8 / 0x5b1137fcd8
+ 6728  6727 |  0.5321   0.2683  1.983 | 2/1 | 0.5321 0.2683 | 0x5b1162edc8 / 0x5b1137fcd8
+ 6733  6732 |  0.5239   0.3396  1.543 | 1/2 | 0.5239 0.3396 | 0x5b1137fcd8 / 0x5b1162edc8
+ 6744  6743 |  0.5375   0.3557  1.511 | 2/1 | 0.5375 0.3557 | 0x5b1162edc8 / 0x5b1137fcd8
+
+=== group flash frames by IDENTICAL present output mean ===
+present output mean 0.3792  at flash frames [300, 300, 300, 302]
+
+=== target serial pattern on the present pass ===
+serial(flash/good)=(1, 2) : 10 reports
+serial(flash/good)=(2, 1) : 9 reports
+serial(flash/good)=(1, 1) : 1 reports
+
+=== "NOT in the other frame" colour target occurrences ===
+38 of 40 present-pass colour targets are NOT in the other frame
+python : Traceback (most recent call last):
+At line:16 char:103
++ ... -01'; Push-Location $loc; $o = python present_pattern.py 2>&1 | Out-S ...
++                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\server\NX2Harmony\NX2Harmony\backends\SAR\.temp\sar-passdump-01\present_pattern.py", line 95, in <module>
+    print('  frame %d %s: %s -> %s' % e)
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+TypeError: not enough arguments for format string

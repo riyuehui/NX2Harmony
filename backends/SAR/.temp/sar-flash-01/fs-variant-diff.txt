@@ -1,0 +1,186 @@
+== 793af3323431348c73c3ff4bf5dd26bc46165d39c691f920b30ca1e958c0ce5d-b7530f698e76.spv
+  words=769 bound=278
+  -- variables --
+    %19   Uniform          Uniform*struct{array[vec4<float32> x 4096]} Binding=[4],DescriptorSet=[0] fp_c3
+         member 0: array[vec4<float32> x 4096] Offset=[0] 
+    %24   UniformConstant  UniformConstant*sampledImage       Binding=[1],DescriptorSet=[0] fp_t_tcb_C
+    %26   UniformConstant  UniformConstant*sampledImage       Binding=[2],DescriptorSet=[0] fp_t_tcb_8
+    %28   UniformConstant  UniformConstant*sampledImage       Binding=[3],DescriptorSet=[0] fp_t_tcb_E
+    %31   Input            Input*vec4<float32>                Location=[1] 
+    %34   Output           Output*vec4<float32>               Location=[0] 
+  -- uniform consumption --
+    Binding=4 set=0 fp_c3: [128,168) [176,180)
+  -- trace --
+    EntryPoint 4 %37 %1852399981
+    FUNCTION %37
+    label %38:
+      %120 = OpAccessChain fp_c3 / 0 / 10 / 0
+      %121 = Load %120
+      %123 = OpFAdd(op129) %121 0.5
+      %126 = OpAccessChain Input[Input*vec4<float32>]{Location=[1]} / 1
+      %127 = Load %126
+      %129 = OpAccessChain fp_c3 / 0 / 10 / 1
+      %130 = Load %129
+      %131 = OpFAdd(op129) %127 %130
+      %132 = Load fp_t_tcb_C
+      %135 = OpCompositeConstruct(op80) %123 %131
+      %140 = OpIsNan(op156) %135
+      %141 = OpSelect(op169) %140 const(136,136) %135
+      %142 = OpImageSampleImplicitLod(op87) %132 %141 %0
+      %145 = OpCompositeExtract(op81) %142 %0
+      %147 = OpCompositeExtract(op81) %142 %3
+      %148 = OpAccessChain Input[Input*vec4<float32>]{Location=[1]} / 0
+      %149 = Load %148
+      %152 = OpFMul(op133) %145 %147
+      %155 = OpAccessChain fp_c3 / 0 / 11 / 0
+      %156 = Load %155
+      %157 = OpFMul(op133) %152 %156
+      %160 = OpFAdd(op129) %157 %157
+      %163 = OpFAdd(op129) %160 %149
+      %164 = Load fp_t_tcb_8
+      %167 = OpCompositeConstruct(op80) %163 %127
+      %168 = OpIsNan(op156) %167
+      %169 = OpSelect(op169) %168 const(136,136) %167
+      %170 = OpImageSampleImplicitLod(op87) %164 %169 %0
+      %173 = OpCompositeExtract(op81) %170 %0
+      %175 = OpCompositeExtract(op81) %170 %1
+      %177 = OpCompositeExtract(op81) %170 %2
+      %179 = OpCompositeExtract(op81) %170 %3
+      %180 = Load fp_t_tcb_E
+      %183 = OpCompositeConstruct(op80) %163 %127
+      %184 = OpIsNan(op156) %183
+      %185 = OpSelect(op169) %184 const(136,136) %183
+      %186 = OpImageSampleImplicitLod(op87) %180 %185 %0
+      %189 = OpCompositeExtract(op81) %186 %0
+      %191 = OpCompositeExtract(op81) %186 %1
+      %193 = OpCompositeExtract(op81) %186 %2
+      %195 = OpCompositeExtract(op81) %186 %3
+      %197 = OpAccessChain fp_c3 / 0 / 9 / 0
+      %198 = Load %197
+      %199 = OpAccessChain fp_c3 / 0 / 9 / 0
+      %200 = Load %199
+      %201 = OpFAdd(op129) %198 %200
+      %202 = OpAccessChain fp_c3 / 0 / 9 / 0
+      %203 = Load %202
+      %204 = OpAccessChain fp_c3 / 0 / 9 / 1
+      %205 = Load %204
+      %206 = OpFAdd(op129) %203 %205
+      %209 = OpAccessChain fp_c3 / 0 / 8 / 0
+      %210 = Load %209
+      %213 = ExtInst Fma %173 %210 %173
+      %215 = OpAccessChain fp_c3 / 0 / 8 / 1
+      %216 = Load %215
+      %218 = ExtInst Fma %175 %216 %175
+      %221 = OpAccessChain fp_c3 / 0 / 8 / 2
+      %222 = Load %221
+      %224 = ExtInst Fma %177 %222 %177
+      %227 = OpAccessChain fp_c3 / 0 / 8 / 3
+      %228 = Load %227
+      %230 = ExtInst Fma %179 %228 %179
+      %231 = OpAccessChain fp_c3 / 0 / 9 / 0
+      %232 = Load %231
+      %233 = OpAccessChain fp_c3 / 0 / 9 / 2
+      %234 = Load %233
+      %235 = OpFAdd(op129) %232 %234
+      %236 = OpAccessChain fp_c3 / 0 / 9 / 0
+      %237 = Load %236
+      %238 = OpAccessChain fp_c3 / 0 / 9 / 3
+      %239 = Load %238
+      %240 = OpFAdd(op129) %237 %239
+      %244 = ExtInst Fma %189 3 %213
+      %247 = ExtInst Fma %191 3 %218
+      %250 = ExtInst Fma %193 3 %224
+      %253 = ExtInst Fma %195 3 %230
+      %257 = ExtInst Fma %244 %201 %244
+      %261 = ExtInst Fma %247 %206 %247
+      %265 = ExtInst Fma %250 %235 %250
+      %269 = ExtInst Fma %253 %240 %253
+      %271 = OpAccessChain Output[Output*vec4<float32>]{Location=[0]} / 0
+      Store %271 <- %257
+      %273 = OpAccessChain Output[Output*vec4<float32>]{Location=[0]} / 1
+      Store %273 <- %261
+      %275 = OpAccessChain Output[Output*vec4<float32>]{Location=[0]} / 2
+      Store %275 <- %265
+      %277 = OpAccessChain Output[Output*vec4<float32>]{Location=[0]} / 3
+      Store %277 <- %269
+      OpReturn
+      OpFunctionEnd
+
+== b6f9a30612be37f9903aff905461f85346ec729119b6252ea7448751388877ef-b7530f698e76.spv
+  words=592 bound=207
+  -- variables --
+    %19   Uniform          Uniform*struct{array[vec4<float32> x 4096]} Binding=[4],DescriptorSet=[0] fp_c3
+         member 0: array[vec4<float32> x 4096] Offset=[0] 
+    %24   UniformConstant  UniformConstant*sampledImage       Binding=[1],DescriptorSet=[0] fp_t_tcb_C
+    %26   UniformConstant  UniformConstant*sampledImage       Binding=[2],DescriptorSet=[0] fp_t_tcb_8
+    %28   UniformConstant  UniformConstant*sampledImage       Binding=[3],DescriptorSet=[0] fp_t_tcb_E
+    %31   Input            Input*vec4<float32>                Location=[1] 
+    %34   Output           Output*vec4<float32>               Location=[0] 
+  -- uniform consumption --
+    Binding=4 set=0 fp_c3: [128,140) [160,168) [176,180)
+  -- trace --
+    EntryPoint 4 %37 %1852399981
+    FUNCTION %37
+    label %38:
+      %97 = OpAccessChain fp_c3 / 0 / 10 / 0
+      %98 = Load %97
+      %100 = OpFAdd(op129) %98 0.5
+      %103 = OpAccessChain Input[Input*vec4<float32>]{Location=[1]} / 1
+      %104 = Load %103
+      %106 = OpAccessChain fp_c3 / 0 / 10 / 1
+      %107 = Load %106
+      %108 = OpFAdd(op129) %104 %107
+      %109 = Load fp_t_tcb_C
+      %112 = OpCompositeConstruct(op80) %100 %108
+      %117 = OpIsNan(op156) %112
+      %118 = OpSelect(op169) %117 const(113,113) %112
+      %119 = OpImageSampleImplicitLod(op87) %109 %118 %0
+      %122 = OpCompositeExtract(op81) %119 %0
+      %124 = OpCompositeExtract(op81) %119 %3
+      %125 = OpAccessChain Input[Input*vec4<float32>]{Location=[1]} / 0
+      %126 = Load %125
+      %129 = OpFMul(op133) %122 %124
+      %132 = OpAccessChain fp_c3 / 0 / 11 / 0
+      %133 = Load %132
+      %134 = OpFMul(op133) %129 %133
+      %137 = OpFAdd(op129) %134 %134
+      %140 = OpFAdd(op129) %137 %126
+      %141 = Load fp_t_tcb_8
+      %144 = OpCompositeConstruct(op80) %140 %104
+      %145 = OpIsNan(op156) %144
+      %146 = OpSelect(op169) %145 const(113,113) %144
+      %147 = OpImageSampleImplicitLod(op87) %141 %146 %0
+      %150 = OpCompositeExtract(op81) %147 %0
+      %152 = OpCompositeExtract(op81) %147 %1
+      %154 = OpCompositeExtract(op81) %147 %2
+      %155 = Load fp_t_tcb_E
+      %158 = OpCompositeConstruct(op80) %140 %104
+      %159 = OpIsNan(op156) %158
+      %160 = OpSelect(op169) %159 const(113,113) %158
+      %161 = OpImageSampleImplicitLod(op87) %155 %160 %0
+      %164 = OpCompositeExtract(op81) %161 %0
+      %166 = OpCompositeExtract(op81) %161 %1
+      %168 = OpCompositeExtract(op81) %161 %2
+      %171 = OpAccessChain fp_c3 / 0 / 8 / 0
+      %172 = Load %171
+      %175 = ExtInst Fma %150 %172 %150
+      %177 = OpAccessChain fp_c3 / 0 / 8 / 1
+      %178 = Load %177
+      %180 = ExtInst Fma %152 %178 %152
+      %183 = OpAccessChain fp_c3 / 0 / 8 / 2
+      %184 = Load %183
+      %186 = ExtInst Fma %154 %184 %154
+      %190 = ExtInst Fma %164 3 %175
+      %193 = ExtInst Fma %166 3 %180
+      %196 = ExtInst Fma %168 3 %186
+      %198 = OpAccessChain Output[Output*vec4<float32>]{Location=[0]} / 0
+      Store %198 <- %190
+      %200 = OpAccessChain Output[Output*vec4<float32>]{Location=[0]} / 1
+      Store %200 <- %193
+      %202 = OpAccessChain Output[Output*vec4<float32>]{Location=[0]} / 2
+      Store %202 <- %196
+      %205 = OpAccessChain Output[Output*vec4<float32>]{Location=[0]} / 3
+      Store %205 <- 1
+      OpReturn
+      OpFunctionEnd
+

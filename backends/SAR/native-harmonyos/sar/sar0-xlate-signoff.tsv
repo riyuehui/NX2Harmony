@@ -1,0 +1,4 @@
+# 13 Sentinels: Aegis Rim 1.00 (sar0): reviewed fallback failure classes.
+# Intentionally empty: no failure has been reviewed or approved.
+# Columns when needed: variant <TAB> class <TAB> reviewer and reason.
+# A row here documents a review; it must never be used to hide an unexamined failure.

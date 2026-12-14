@@ -1,0 +1,5 @@
+# Unicorn Overlord 1.05 (uo262144): every default variant the full seed does not hold (uo_seed.py --classify):
+# the translator failed on it, or spirv-val set the module aside. variant <TAB> stage <TAB> class <TAB> where <TAB> message
+# (the error and its place only). How each class is handled (a fallback class needs a sign-off in uo262144-xlate-signoff.tsv):
+#   spirv-val: a module the translator wrote and spirv-val refuses: set aside, the draw skipped and requested; needs a sign-off until the class is known
+#   xlate:exception: the translator throws: no module, the draw skipped and requested (the device fill fails the same); needs a sign-off

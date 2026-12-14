@@ -1,0 +1,20 @@
+# DRAGON QUEST XI S 1.0.4 (dqxis262144): every default variant the full seed does not hold (dqxis_seed.py --classify):
+# the translator failed on it, or spirv-val set the module aside. variant <TAB> stage <TAB> class <TAB> where <TAB> message
+# (the error and its place only). How each class is handled (a fallback class needs a sign-off in dqxis262144-xlate-signoff.tsv):
+#   spirv-val: a module the translator wrote and spirv-val refuses: set aside, the draw skipped and requested; needs a sign-off until the class is known
+#   xlate:chain-no-geometry: the shared translation chain accepts vs/ps/cs only (totk_xlate Service.cs:409). The 23 geometry keys are inventoried and gated but NOT planned, so a default pass should not reach this class; it is here for a device fill that asks for one. Supporting geometry means changing a component UO/SAR/KSA share: a separate decision. Needs a sign-off
+#   xlate:sc-nullptr-compute: SPIRV-Cross throws nullptr on a compute module: 12 of a 200-key sample, all larger than the passing mean (14,293 vs 4,854 bytes of GPU code). Not a shared-memory or thread-group limit -- 32768 shared and (512,1,1) also pass. The draw is skipped and requested on the device. Needs a sign-off
+#   xlate:exception: the translator throws: no module, the draw skipped and requested (the device fill fails the same); needs a sign-off
+1017b494e294dea0754b0dcbe434832cd89c681943788748be65db6b1f9afe04-b7530f698e76	cs	xlate:sc-nullptr-compute	xlate	RuntimeError
+22d45abf1403c03dd77c65a29ef9b6a0410e6dd90e9edb3b1257dbcbe082af08-b7530f698e76	cs	xlate:sc-nullptr-compute	xlate	RuntimeError
+4e49b65f714378bade3347523b1c45046b9bba9ec806af99809cd25ecaa66b79-b7530f698e76	cs	xlate:sc-nullptr-compute	xlate	RuntimeError
+4faf4f12b6fdd2f560acd6531bbd12363cd29b0272f3944a987d1d7ad4bf0d0a-b7530f698e76	cs	xlate:sc-nullptr-compute	xlate	RuntimeError
+89bebaf83cefc1926882f83869e194c7107ac6cc6eaedbdf5b2e451b81a67645-b7530f698e76	cs	xlate:sc-nullptr-compute	xlate	RuntimeError
+8c0675ac7a5e136ee6e9748efb40a6d8d15f984477b6ff389a923a9a6cd11c7e-b7530f698e76	cs	xlate:sc-nullptr-compute	xlate	RuntimeError
+90654df14691d66a055a559b1bf9cb81178966b70955c616d5c338ef6d8eebc2-b7530f698e76	cs	xlate:sc-nullptr-compute	xlate	RuntimeError
+a00a3b7d9513bfcaee86c5015b63caf8a31eca5c95cbd5a758d5436b75cb6a13-b7530f698e76	cs	xlate:sc-nullptr-compute	xlate	RuntimeError
+a667cfd7cb934fa747644ac98299b6e2091d50c1a397d07e1744ec34a0c187e3-b7530f698e76	cs	xlate:sc-nullptr-compute	xlate	RuntimeError
+c727ba4792a83294f29ad9898bee7cba1186cbf284c6611b061908674e58eb20-b7530f698e76	cs	xlate:sc-nullptr-compute	xlate	RuntimeError
+dc466f844976c7696ee9cb09bd4bc664c5bbbc40dbfe6c2ac893bdbdd8356034-b7530f698e76	cs	xlate:sc-nullptr-compute	xlate	RuntimeError
+e4a5aeb290e809bc5784e7a77e25c648d305c596d8839b76c8bbba780d3904e6-b7530f698e76	cs	xlate:sc-nullptr-compute	xlate	RuntimeError
+fb84b2ab912c53867f8d7b1261881955e1816296fdcd82e7fe6b8ffcb7108514-b7530f698e76	cs	xlate:sc-nullptr-compute	xlate	RuntimeError

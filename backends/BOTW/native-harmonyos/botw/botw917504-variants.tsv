@@ -1,0 +1,51 @@
+# Breath of the Wild 1.05 (botw917504): variants translated after the full first pass (botw_seed.py --variants),
+# written by botw_seed.py --attrint from the seed's default .vv rows; a device fill (botw_seed.py --fill) adds the
+# variants it translated here too. variant <TAB> stage <TAB> answers [<TAB> sha1].
+# The answers are the request's (the runtime's defaults left out: tex=2d, img unset, attr=float, fout=float); the
+# suffix is prepare_shader_seed.suffix() of them; the runtime picks a variant by its .vv row (vk_shader.c
+# deps_match), which lists every dependency. SW5's --texbuf step (KTGL's light and decal lists on combined-handle
+# slots 16-21) has no counterpart in this engine, so this file starts empty: the attrint pass and the device's
+# fills add its rows, and seed_check_botw.py checks every row against the runtime's choice.
+#
+# botw_seed.py --attrint: every default vertex module whose inputs are used as an integer gets one variant with those
+# inputs uint (<build>/attrint-locations.tsv). Its rows look like
+#   <key>-<12 hex><TAB>vs<TAB>attr:<location>=uint[;attr:<location>=uint...]
+# A device fill's row also carries the module's SHA-1 in the fourth column.
+# --attrint (design 7.4, v1 as Kirby a1f755d): every default vertex module whose inputs are used as an integer gets one
+# variant with all those inputs uint (<build>/attrint-locations.tsv); sint and mixed answers wait for the device (v2).
+18079c9be4553cfd59df9a4545d87ccff6caa5a6aa4484cf4e7cd3118d72d0ec-d168c86e5b82	vs	attr:4=uint
+1a44d7fac8dec25a2d3ef0359e9f989184ddff227ea73badfb5731aa5146666c-d168c86e5b82	vs	attr:4=uint
+22597996ce6b18868598601b81e969cd6fbd9e6bfab6c90eac03adf744c1f7b4-d168c86e5b82	vs	attr:4=uint
+250628de525d25123ed7ab8b4a736e26585564e7fb1e487d81826471ec28dc81-d168c86e5b82	vs	attr:4=uint
+255e762cdb6f75ea258a0789cbdccb2af1a0b19dc8a2c3d0a7938b6feaa5a2e5-d168c86e5b82	vs	attr:4=uint
+2d2533c0d817a29baf624bc9bab0235681bd8e6af0cc89275533534670bb2dfd-8cbd849c5a89	vs	attr:3=uint
+31c046a24904b56eae262c5f9bf59292cb220a75b69eaf0c3d2b3a15a2ea23f1-d168c86e5b82	vs	attr:4=uint
+3867bcd17d582723b45dc415f8f8df6c8fac10ab672fba889420a53d335995f4-8cbd849c5a89	vs	attr:3=uint
+391760ea30da7aa0d155102f65c2fe2b282dedb4fcb0452316aadd085a89df7e-d168c86e5b82	vs	attr:4=uint
+46170991de5fc38ba2994886c28450c3aa362529d1bff6f261291b36f44fcc2d-d168c86e5b82	vs	attr:4=uint
+4af25802e991c32f329dfa151c0408bf1f319773081546f8706646621d6c4774-8cbd849c5a89	vs	attr:3=uint
+5bfd4ece6f0a0196546e34305257185a399938bdb08c8e6eb0c6683ae7e7a881-8cbd849c5a89	vs	attr:3=uint
+630ce4863fa3d9794ed776969052fbf3154ee028bb2d8d13027f8cfd7ac9d4d7-8cbd849c5a89	vs	attr:3=uint
+65d39061656b3ac64bb41d67717e3738cc7f26a3c28f54a4ef89848f303f5e3a-8cbd849c5a89	vs	attr:3=uint
+69eb51bc0826e12ffe61a53729d5437784161ca2fc847f0581388441a8e09910-8cbd849c5a89	vs	attr:3=uint
+6bce4645d7604b5c0f5f495cd600993f4a159adfc76e8e36cfd4da8fe37e07dd-8cbd849c5a89	vs	attr:3=uint
+7018eeb2ade4406c513b8228455f0562d63fde8230d7d0d4a9d179f99ad34073-8cbd849c5a89	vs	attr:3=uint
+752cc0e608f4f7991ff36f531bece262a1bdcaa2b22fd0fb53c22e492f0cdf8a-8cbd849c5a89	vs	attr:3=uint
+77f37072c47af3bb4a650960caf91cf53f58ad91a4cd32393dad33821f34d8ff-8cbd849c5a89	vs	attr:3=uint
+7f18c58f68165922b9739f1f83cbdbeb94e30b57ffa18f9b30ab0d96cb87f280-d168c86e5b82	vs	attr:4=uint
+8229d319cca04b3857461640f623da4f1598fa3ea173002a7a679a91b3baa4e1-8cbd849c5a89	vs	attr:3=uint
+90db03a33353717dad5397f60421c45232435524f5c02bbed37eff00847e3af5-8cbd849c5a89	vs	attr:3=uint
+96d29cfddd6730a5f6fd693e0ee412759e182193e866494bee7b8529fc60522d-8cbd849c5a89	vs	attr:3=uint
+9efedd8fde0757eba2c1b7c00e68dcdd429c4561b1ea68a63619ed3e1de985e1-8cbd849c5a89	vs	attr:3=uint
+b148a2e31b0f9c7c96b5a21a1820fff0eacc96f52de21c8485bbad9256a08e7d-8cbd849c5a89	vs	attr:3=uint
+b18e57feacfd9f8d1478fb0d58cb8a1d4a1c40a499664745760f3adf4498a847-8cbd849c5a89	vs	attr:3=uint
+b1deba985a353b7d050e4b9c940a5a3e61609868f0d4e6b395d92dffbcd8d743-8cbd849c5a89	vs	attr:3=uint
+b650d7381139e8854a0e3af86218dd80c16071105fd4dc2fc9472ff70a7c4536-8cbd849c5a89	vs	attr:3=uint
+be811c75cd4f797fa2970f00d8a89700b8803ba9ae7467a21215fd682c095668-8cbd849c5a89	vs	attr:3=uint
+cd59bb7e15fe3be6493fd3dff5c33f5ffae3563dc242f9df1a6cbff096541eee-8cbd849c5a89	vs	attr:3=uint
+ce279d77518e99295859eb9eeabfb1a6f1e622a22c28f15c1867382bc32e3766-8cbd849c5a89	vs	attr:3=uint
+d472c77ef3cdf85e99f4a6aeab3e9a4980389f742e9e8ed087037a8b524617fd-d168c86e5b82	vs	attr:4=uint
+d5dd59882bd4e47de44ffee531ae43891b3a85f05033aa2bfc94f5c2218a8598-d168c86e5b82	vs	attr:4=uint
+e78bce134e6dfa09e42decc02f0a5b35d42f8cb7038ec8ff048316c80f40942e-8cbd849c5a89	vs	attr:3=uint
+ef6a423bd63b942d804d8e4cbfcbc9d46c5d039d31a0c60ce34921befda78970-d168c86e5b82	vs	attr:4=uint
+fbd73b0ac3c81978b6c89c6f85879f4f799ca07c790e804f59ad5c753f74bdce-8cbd849c5a89	vs	attr:3=uint

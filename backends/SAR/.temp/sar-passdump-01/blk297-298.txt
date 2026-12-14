@@ -1,0 +1,34 @@
+=== frame 297 : 1609 lines ===
+    report counter type 0 at 0x2164c80000
+    clear colour 0 mask 0xf value 0,0,0,1
+  p0318 4096x4096 colour 1 depth fmt 0 draws 0 cleared 0x1 c0@0x21007a0000 clear0=00000000,00000000,00000000,3f800000(0)
+    clear colour 0 mask 0xf value 0,0,0,1
+  p0319 1280x720 colour 1 depth fmt 126 draws 0 cleared 0x101 c0@0x20ff8a0000 d@0x20ff030000 clear0=00000000,00000000,00000000,3f800000(0)
+  p0320 1280x720 colour 1 depth fmt 126 draws 653 cleared 0 c0@0x20ff8a0000 d@0x20ff030000
+  p0321 1280x720 colour 1 depth fmt 126 draws 652 cleared 0 c0@0x21003e0000 d@0x20ff030000
+  p0322 1280x720 colour 1 depth fmt 126 draws 3 cleared 0 c0@0x20ff8a0000 d@0x20ff030000
+  p0323 1280x720 colour 1 depth fmt 126 draws 123 cleared 0 c0@0x21003e0000 d@0x20ff030000
+  p0324 1280x720 colour 1 depth fmt 126 draws 1 cleared 0 c0@0x20ff8a0000 d@0x20ff030000
+  p0325 1280x720 colour 1 depth fmt 126 draws 123 cleared 0 c0@0x21003e0000 d@0x20ff030000
+  p0326 1280x720 colour 1 depth fmt 126 draws 39 cleared 0 c0@0x20ff8a0000 d@0x20ff030000
+    report counter type 1 at 0x2164c8ae00
+  p0327 1920x1080 colour 1 depth fmt 126 draws 1 cleared 0 c0@0x20fdf50000 d@0x20ff030000
+  (draw lines omitted: 1595)
+
+=== frame 298 : 1592 lines ===
+    report counter type 0 at 0x2164c80000
+    clear colour 0 mask 0xf value 0,0,0,1
+  p0328 4096x4096 colour 1 depth fmt 0 draws 0 cleared 0x1 c0@0x21007a0000 clear0=00000000,00000000,00000000,3f800000(0)
+    clear colour 0 mask 0xf value 0,0,0,1
+  p0329 1280x720 colour 1 depth fmt 126 draws 0 cleared 0x101 c0@0x20ff8a0000 d@0x20ff030000 clear0=00000000,00000000,00000000,3f800000(0)
+  p0330 1280x720 colour 1 depth fmt 126 draws 653 cleared 0 c0@0x20ff8a0000 d@0x20ff030000
+  p0331 1280x720 colour 1 depth fmt 126 draws 652 cleared 0 c0@0x21003e0000 d@0x20ff030000
+  p0332 1280x720 colour 1 depth fmt 126 draws 3 cleared 0 c0@0x20ff8a0000 d@0x20ff030000
+  p0333 1280x720 colour 1 depth fmt 126 draws 123 cleared 0 c0@0x21003e0000 d@0x20ff030000
+  p0334 1280x720 colour 1 depth fmt 126 draws 1 cleared 0 c0@0x20ff8a0000 d@0x20ff030000
+  p0335 1280x720 colour 1 depth fmt 126 draws 123 cleared 0 c0@0x21003e0000 d@0x20ff030000
+  p0336 1280x720 colour 1 depth fmt 126 draws 22 cleared 0 c0@0x20ff8a0000 d@0x20ff030000
+    report counter type 1 at 0x2164c8ac00
+  p0337 1920x1080 colour 1 depth fmt 126 draws 1 cleared 0 c0@0x20fe7c0000 d@0x20ff030000
+  (draw lines omitted: 1578)
+

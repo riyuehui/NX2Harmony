@@ -1,0 +1,437 @@
+locally available programs: 8
+  0335ab33d0ca2cc2  {}
+  414a68b26cddfbab  {}
+  766b37a4dc8c15ec  {0: [(192, 272), (320, 328)]}
+  9d071ac8c1ad7fff  {0: [(0, 80)]}
+  bce015ea372217c5  {0: [(0, 80), (112, 120)]}
+  ca1e8e4dc8ee46e8  {0: [(0, 64)], 1: [(0, 16)]}
+  e45c4956a58b41c3  {0: [(0, 68)], 1: [(0, 16)]}
+  e80556c390d8a563  {0: [(0, 80), (112, 120)]}
+
+file=D:\server\NX2Harmony\NX2Harmony\backends\SAR\.temp\sar-flash-01\totk-native-ic2.log reports=41
+
+== uniform difference verdicts (ordinal-paired, vs uniform only) ==
+  diff CONSUMED                66
+  diff DEAD-BYTES              14
+  identical                    199
+  non-vs-uniform skipped       5
+  only one side                26
+
+== per report ==
+frame(good)   passes  CONSUMED  DEAD  UNKNOWN  draw-deltas            texture-set-deltas
+F274  (273  )   1        0       0      0     none                   none
+F274  (275  )   3        2       0      0     -57                    p5+0/-1;p6+0/-3
+F276  (275  )   1        0       0      0     none                   none
+F304  (305  )   0        0       0      0     none                   none
+F305  (306  )   7       12       0      0     none                   none
+F306  (307  )   5        9       0      0     +34                    none
+F435  (436  )   0        0       0      0     none                   none
+F436  (437  )   2        2       0      0     none                   p2+1/-0
+F437  (438  )   0        0       0      0     none                   none
+F445  (450  )   2        4       0      0     none                   p2+0/-1
+F666  (670  )   3        6       0      0     none                   none
+F779  (780  )   1        0       0      0     none                   none
+F779  (780  )   1        0       0      0     none                   none
+F819  (820  )   1        0       0      0     none                   none
+F819  (820  )   1        0       0      0     none                   none
+F820  (821  )   1        0       0      0     none                   none
+F821  (822  )   1        0       0      0     none                   none
+F821  (822  )   1        0       0      0     none                   none
+F850  (849  )   1        0       0      0     none                   none
+F850  (851  )   1        0       0      0     none                   none
+F850  (851  )   1        0       0      0     none                   none
+F851  (852  )   1        0       0      0     none                   none
+F924  (925  )   1        0       0      0     none                   none
+F1131 (1130 )   5        0       3      0     +6                     p2+1/-0
+F1141 (1140 )   5        0       3      0     none                   p2+0/-1
+F1143 (1142 )   3        1       1      0     -245                   p2+0/-10
+F1526 (1525 )   5        6       0      0     none                   none
+F1528 (1527 )   1        0       0      0     none                   none
+F3764 (3765 )   1        0       0      0     none                   none
+F7388 (7387 )   2        0       1      0     none                   none
+F7444 (7443 )   2        0       1      0     none                   none
+F7468 (7467 )   2        0       1      0     none                   none
+F8070 (8071 )   1        0       0      0     none                   none
+F8072 (8073 )   1        0       0      0     none                   none
+F8233 (8235 )   4        0       4      0     +1                     none
+F8362 (8363 )   1        0       0      0     none                   none
+F10099(10100)   1        0       0      0     none                   none
+F11496(11497)   1        0       0      0     none                   none
+F11606(11607)   6       24       0      0     -1                     none
+F11712(11713)   1        0       0      0     none                   none
+F13702(13704)   1        0       0      0     none                   none
+
+reports with >=1 CONSUMED uniform difference: 9 / 41
+reports with >=1 UNKNOWN-VS difference:       0 / 41
+
+== CONSUMED differences in detail ==
+F274 vs F275 pass 5(g5) draws 3/3 out xinf | vs uniform 0 #0 addr 0x2164c84f00/0x2164c84f00
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(112, 116), (116, 120)]
+     float[28] byte 112: flash=1.0 good=0.00078125
+     float[29] byte 116: flash=1.0 good=0.00138889
+F274 vs F275 pass 5(g5) draws 3/3 out xinf | vs uniform 0 #1 addr 0x2164c85000/0x2164c85000
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[16] byte 64: flash=0.0 good=0.7
+F305 vs F306 pass 2(g2) draws 653/653 out x1.62 | vs uniform 0 #0 addr 0x2164c84400/0x2164c84400
+   consumed ranges [(0, 68)]; differing bytes [(0, 4), (20, 24), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=-0.0011233 good=-0.00113319
+     float[5] byte 20: flash=0.00199698 good=0.00201456
+     float[16] byte 64: flash=0.666667 good=0.333333
+F305 vs F306 pass 2(g2) draws 653/653 out x1.62 | vs uniform 0 #1 addr 0x2164c84600/0x2164c84600
+   consumed ranges [(0, 68)]; differing bytes [(0, 4), (20, 24), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.0011233 good=0.00113319
+     float[5] byte 20: flash=-0.00199698 good=-0.00201456
+     float[16] byte 64: flash=0.666667 good=0.333333
+F305 vs F306 pass 3(g3) draws 652/652 out x1.45 | vs uniform 0 #1 addr 0x2164c84a00/0x2164c84a00
+   consumed ranges [(0, 80)]; differing bytes [(0, 4), (20, 24), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.0011233 good=0.00113319
+     float[5] byte 20: flash=-0.00199698 good=-0.00201456
+     float[16] byte 64: flash=0.666667 good=0.333333
+F305 vs F306 pass 4(g4) draws 3/3 out x1.35 | vs uniform 0 #1 addr 0x2164c84e00/0x2164c84e00
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(0, 4), (20, 24), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.00113137 good=0.00113715
+     float[5] byte 20: flash=-0.00201132 good=-0.0020216
+     float[16] byte 64: flash=0.172222 good=0.183333
+F305 vs F306 pass 5(g5) draws 123/123 out x2.38 | vs uniform 0 #1 addr 0x2164c85200/0x2164c85200
+   consumed ranges [(0, 80)]; differing bytes [(64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[16] byte 64: flash=0.125 good=0.375
+F305 vs F306 pass 7(g7) draws 123/123 out x883.00 | vs uniform 0 #1 addr 0x2164c85800/0x2164c85800
+   consumed ranges [(0, 80)]; differing bytes [(64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[16] byte 64: flash=0.125 good=0.375
+F305 vs F306 pass 8(g8) draws 39/39 out x1.35 | vs uniform 0 #1 addr 0x2164c85c00/0x2164c85c00
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(20, 24), (48, 52), (52, 56), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[5] byte 20: flash=0.00188861 good=0.00186879
+     float[12] byte 48: flash=0.589185 good=0.590523
+     float[13] byte 52: flash=0.925218 good=0.927597
+     float[16] byte 64: flash=0.933333 good=0.966667
+F305 vs F306 pass 8(g8) draws 39/39 out x1.35 | vs uniform 0 #2 addr 0x2164c85e00/0x2164c85e00
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(20, 24), (48, 52), (52, 56), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[5] byte 20: flash=-0.00288807 good=-0.0028286
+     float[12] byte 48: flash=-0.776272 good=-0.777833
+     float[13] byte 52: flash=-1.01931 good=-1.02288
+     float[16] byte 64: flash=0.933333 good=0.966667
+F305 vs F306 pass 8(g8) draws 39/39 out x1.35 | vs uniform 0 #3 addr 0x2164c86000/0x2164c86000
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[16] byte 64: flash=0.00316453 good=0.00949365
+F305 vs F306 pass 8(g8) draws 39/39 out x1.35 | vs uniform 0 #4 addr 0x2164c86200/0x2164c86200
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[16] byte 64: flash=0.00316453 good=0.00949365
+F305 vs F306 pass 8(g8) draws 39/39 out x1.35 | vs uniform 1 #0 addr 0x2164c85d00/0x2164c85d00
+   consumed ranges [(0, 16)]; differing bytes [(12, 16)]
+     float[3] byte 12: flash=0.0196078 good=0.00784314
+F305 vs F306 pass 8(g8) draws 39/39 out x1.35 | vs uniform 1 #1 addr 0x2164c85f00/0x2164c85f00
+   consumed ranges [(0, 16)]; differing bytes [(12, 16)]
+     float[3] byte 12: flash=0.00784314 good=0.00392157
+F306 vs F307 pass 3(g3) draws 652/652 out x1.58 | vs uniform 0 #1 addr 0x2164c84a00/0x2164c84a00
+   consumed ranges [(0, 80)]; differing bytes [(0, 4), (20, 24), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.00113319 good=0.00114583
+     float[5] byte 20: flash=-0.00201456 good=-0.00203704
+     float[16] byte 64: flash=0.333333 good=0.0
+F306 vs F307 pass 4(g4) draws 3/3 out x1.51 | vs uniform 0 #1 addr 0x2164c84e00/0x2164c84e00
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(0, 4), (20, 24), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.00113715 good=0.00114294
+     float[5] byte 20: flash=-0.0020216 good=-0.00203189
+     float[16] byte 64: flash=0.183333 good=0.194444
+F306 vs F307 pass 5(g5) draws 123/123 out x12.65 | vs uniform 0 #1 addr 0x2164c85200/0x2164c85200
+   consumed ranges [(0, 80)]; differing bytes [(64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[16] byte 64: flash=0.375 good=0.625
+F306 vs F307 pass 8(g8) draws 39/5 out x1.52 | vs uniform 0 #1 addr 0x2164c85c00/0x2164c85c00
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(0, 4), (20, 24), (48, 52), (52, 56), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=-0.0015625 good=0.00104167
+     float[5] byte 20: flash=0.00186879 good=-0.00185185
+     float[12] byte 48: flash=0.590523 good=0.0
+     float[13] byte 52: flash=0.927597 good=0.0
+     float[16] byte 64: flash=0.966667 good=0.0158228
+F306 vs F307 pass 8(g8) draws 39/5 out x1.52 | vs uniform 0 #2 addr 0x2164c85e00/0x2164c85e00
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(0, 4), (20, 24), (48, 52), (52, 56), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.00208333 good=0.00104167
+     float[5] byte 20: flash=-0.0028286 good=-0.00185185
+     float[12] byte 48: flash=-0.777833 good=0.0
+     float[13] byte 52: flash=-1.02288 good=0.0
+     float[16] byte 64: flash=0.966667 good=0.0158228
+F306 vs F307 pass 8(g8) draws 39/5 out x1.52 | vs uniform 0 #3 addr 0x2164c86000/0x2164c88e00
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(0, 4), (20, 24), (40, 44), (52, 56), (64, 68), (68, 72), (72, 76), (76, 80), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.00104167 good=0.000833333
+     float[5] byte 20: flash=-0.00185185 good=-0.00148148
+     float[10] byte 40: flash=0.0 good=-0.000666667
+     float[13] byte 52: flash=0.0 good=0.185185
+     float[16] byte 64: flash=0.00949365 good=1.0
+     float[17] byte 68: flash=4.48416e-44 good=1.0
+     float[18] byte 72: flash=-3.04188e-16 good=1.0
+     float[19] byte 76: flash=1.31722e-43 good=0.0
+F306 vs F307 pass 8(g8) draws 39/5 out x1.52 | vs uniform 0 #4 addr 0x2164c86200/0x2164c88f00
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(0, 4), (20, 24), (40, 44), (52, 56), (64, 68), (68, 72), (72, 76), (76, 80), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.00104167 good=0.000833333
+     float[5] byte 20: flash=-0.00185185 good=-0.00148148
+     float[10] byte 40: flash=0.0 good=-0.000666667
+     float[13] byte 52: flash=0.0 good=0.185185
+     float[16] byte 64: flash=0.00949365 good=1.0
+     float[17] byte 68: flash=4.48416e-44 good=1.0
+     float[18] byte 72: flash=-3.04188e-16 good=1.0
+     float[19] byte 76: flash=1.31722e-43 good=0.0
+F306 vs F307 pass 8(g8) draws 39/5 out x1.52 | vs uniform 1 #0 addr 0x2164c85d00/0x2164c85d00
+   consumed ranges [(0, 16)]; differing bytes [(0, 4), (4, 8), (12, 16)]
+     float[0] byte 0: flash=0.0 good=1.0
+     float[1] byte 4: flash=0.501961 good=1.0
+     float[3] byte 12: flash=0.00784314 good=1.0
+F306 vs F307 pass 8(g8) draws 39/5 out x1.52 | vs uniform 1 #1 addr 0x2164c85f00/0x2164c85f00
+   consumed ranges [(0, 16)]; differing bytes [(0, 4), (4, 8), (12, 16)]
+     float[0] byte 0: flash=0.0 good=1.0
+     float[1] byte 4: flash=0.501961 good=1.0
+     float[3] byte 12: flash=0.00392157 good=1.0
+F436 vs F437 pass 2(g2) draws 2/2 out x0.31 | vs uniform 0 #0 addr 0x2164c84400/0x2164c84400
+   consumed ranges [(0, 68)]; differing bytes [(0, 4), (20, 24), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.00130208 good=0.00104167
+     float[5] byte 20: flash=-0.00231481 good=-0.00185185
+     float[16] byte 64: flash=0.5 good=0.0
+F436 vs F437 pass 5(g5) draws 123/123 out x3.28 | vs uniform 0 #1 addr 0x2164c84e00/0x2164c84e00
+   consumed ranges [(0, 80)]; differing bytes [(0, 4), (20, 24), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.0016369 good=0.00193452
+     float[5] byte 20: flash=-0.00291005 good=-0.00343915
+     float[16] byte 64: flash=0.285714 good=0.428571
+F445 vs F450 pass 2(g2) draws 5/5 out x0.00 | vs uniform 0 #0 addr 0x2164c84400/0x2164c84400
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(0, 4), (20, 24)]
+     float[0] byte 0: flash=0.000520833 good=0.0009375
+     float[5] byte 20: flash=-0.000925926 good=-0.00166667
+F445 vs F450 pass 2(g2) draws 5/5 out x0.00 | vs uniform 0 #1 addr 0x2164c84600/0x2164c84600
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[16] byte 64: flash=0.506329 good=0.522152
+F445 vs F450 pass 2(g2) draws 5/5 out x0.00 | vs uniform 0 #2 addr 0x2164c84800/0x2164c84800
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[16] byte 64: flash=0.506329 good=0.522152
+F445 vs F450 pass 2(g2) draws 5/5 out x0.00 | vs uniform 1 #0 addr 0x2164c84500/0x2164c84500
+   consumed ranges [(0, 16)]; differing bytes [(0, 4), (4, 8), (8, 12)]
+     float[0] byte 0: flash=0.501961 good=1.0
+     float[1] byte 4: flash=0.501961 good=1.0
+     float[2] byte 8: flash=0.501961 good=1.0
+F666 vs F670 pass 2(g2) draws 208/208 out x0.00 | vs uniform 0 #1 addr 0x2164c84500/0x2164c84500
+   consumed ranges [(0, 80)]; differing bytes [(48, 52), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[12] byte 48: flash=-0.01875 good=-0.0178021
+     float[16] byte 64: flash=0.0 good=0.0116667
+F666 vs F670 pass 2(g2) draws 208/208 out x0.00 | vs uniform 0 #2 addr 0x2164c84700/0x2164c84700
+   consumed ranges [(0, 80)]; differing bytes [(64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[16] byte 64: flash=0.0 good=0.0583333
+F666 vs F670 pass 2(g2) draws 208/208 out x0.00 | vs uniform 0 #3 addr 0x2164c84900/0x2164c84900
+   consumed ranges [(0, 80)]; differing bytes [(48, 52), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[12] byte 48: flash=0.0625 good=0.0644575
+     float[16] byte 64: flash=0.0 good=0.75
+F666 vs F670 pass 2(g2) draws 208/208 out x0.00 | vs uniform 0 #4 addr 0x2164c84b00/0x2164c84b00
+   consumed ranges [(0, 80)]; differing bytes [(48, 52), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[12] byte 48: flash=-0.166667 good=-0.162262
+     float[16] byte 64: flash=0.0 good=0.75
+F666 vs F670 pass 2(g2) draws 208/208 out x0.00 | vs uniform 0 #5 addr 0x2164c84d00/0x2164c84d00
+   consumed ranges [(0, 80)]; differing bytes [(48, 52), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[12] byte 48: flash=0.0625 good=0.0661703
+     float[16] byte 64: flash=0.0 good=0.75
+F666 vs F670 pass 2(g2) draws 208/208 out x0.00 | vs uniform 0 #6 addr 0x2164c84f00/0x2164c84f00
+   consumed ranges [(0, 80)]; differing bytes [(48, 52), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[12] byte 48: flash=0.0 good=0.00440436
+     float[16] byte 64: flash=0.0 good=0.75
+F1143 vs F1142 pass 2(g3) draws 1/246 out x0.05 | vs uniform 0 #0 addr 0x2164c84400/0x2164c84500
+   consumed ranges [(0, 80)]; differing bytes [(0, 4), (20, 24), (40, 44), (48, 52), (64, 68), (68, 72), (72, 76), (76, 80), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.00104167 good=0.00182292
+     float[5] byte 20: flash=-0.00185185 good=-0.00324074
+     float[10] byte 40: flash=-0.000666667 good=0.0
+     float[12] byte 48: flash=0.0 good=0.00208333
+     float[16] byte 64: flash=1.0 good=0.383333
+     float[17] byte 68: flash=1.0 good=4.48416e-44
+     float[18] byte 72: flash=1.0 good=-3.04188e-16
+     float[19] byte 76: flash=1.0 good=1.31722e-43
+F1526 vs F1525 pass 8(g8) draws 23/23 out x2.29 | vs uniform 0 #0 addr 0x2164c8e100/0x2164c8c900
+   consumed ranges [(0, 64)]; differing bytes [(0, 4), (4, 8), (16, 20), (20, 24), (32, 36), (36, 40), (48, 52), (52, 56)]
+     float[0] byte 0: flash=0.841217 good=0.839925
+     float[1] byte 4: flash=2.89821e-08 good=-1.21383e-08
+     float[4] byte 16: flash=-3.10077e-09 good=2.17998e-08
+     float[5] byte 20: flash=-3.67892 good=-3.67327
+     float[8] byte 32: flash=-1.54071e-09 good=-1.81286e-09
+     float[9] byte 36: flash=-4.40324e-08 good=-4.36903e-08
+     float[12] byte 48: flash=0.00012207 good=6.10352e-05
+     float[13] byte 52: flash=343.216 good=342.69
+F1526 vs F1525 pass 8(g8) draws 23/23 out x2.29 | vs uniform 0 #1 addr 0x2164c8e900/0x2164c8d100
+   consumed ranges [(0, 64)]; differing bytes [(0, 4), (4, 8), (16, 20), (20, 24), (32, 36), (36, 40), (48, 52), (52, 56), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.841217 good=0.839925
+     float[1] byte 4: flash=2.89821e-08 good=-1.21383e-08
+     float[4] byte 16: flash=-4.12369e-09 good=1.89801e-09
+     float[5] byte 20: flash=-1.4955 good=-1.4932
+     float[8] byte 32: flash=-1.54071e-09 good=-1.81286e-09
+     float[9] byte 36: flash=-4.40324e-08 good=-4.36903e-08
+     float[12] byte 48: flash=0.00012207 good=6.10352e-05
+     float[13] byte 52: flash=359.667 good=359.115
+F1526 vs F1525 pass 8(g8) draws 23/23 out x2.29 | vs uniform 0 #2 addr 0x2164c8eb00/0x2164c8d300
+   consumed ranges [(0, 64)]; differing bytes [(0, 4), (4, 8), (16, 20), (20, 24), (32, 36), (36, 40), (48, 52), (52, 56)]
+     float[0] byte 0: flash=0.841217 good=0.839925
+     float[1] byte 4: flash=2.89821e-08 good=-1.21383e-08
+     float[4] byte 16: flash=-4.12369e-09 good=1.89801e-09
+     float[5] byte 20: flash=-1.4955 good=-1.4932
+     float[8] byte 32: flash=-1.54071e-09 good=-1.81286e-09
+     float[9] byte 36: flash=-4.40324e-08 good=-4.36903e-08
+     float[12] byte 48: flash=0.00012207 good=6.10352e-05
+     float[13] byte 52: flash=359.667 good=359.115
+F1526 vs F1525 pass 8(g8) draws 23/23 out x2.29 | vs uniform 0 #3 addr 0x2164c8ed00/0x2164c8d500
+   consumed ranges [(0, 64)]; differing bytes [(0, 4), (4, 8), (16, 20), (20, 24), (32, 36), (36, 40), (48, 52), (52, 56), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.841217 good=0.839925
+     float[1] byte 4: flash=2.89821e-08 good=-1.21383e-08
+     float[4] byte 16: flash=-4.12369e-09 good=1.89801e-09
+     float[5] byte 20: flash=-1.4955 good=-1.4932
+     float[8] byte 32: flash=-1.54071e-09 good=-1.81286e-09
+     float[9] byte 36: flash=-4.40324e-08 good=-4.36903e-08
+     float[12] byte 48: flash=0.00012207 good=6.10352e-05
+     float[13] byte 52: flash=359.667 good=359.115
+F1526 vs F1525 pass 8(g8) draws 23/23 out x2.29 | vs uniform 0 #4 addr 0x2164c8ef00/0x2164c8d700
+   consumed ranges [(0, 64)]; differing bytes [(0, 4), (4, 8), (16, 20), (20, 24), (32, 36), (36, 40), (48, 52), (52, 56), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.841217 good=0.839925
+     float[1] byte 4: flash=2.89821e-08 good=-1.21383e-08
+     float[4] byte 16: flash=-4.12369e-09 good=1.89801e-09
+     float[5] byte 20: flash=-1.4955 good=-1.4932
+     float[8] byte 32: flash=-1.54071e-09 good=-1.81286e-09
+     float[9] byte 36: flash=-4.40324e-08 good=-4.36903e-08
+     float[12] byte 48: flash=0.00012207 good=6.10352e-05
+     float[13] byte 52: flash=359.667 good=359.115
+F1526 vs F1525 pass 8(g8) draws 23/23 out x2.29 | vs uniform 0 #5 addr 0x2164c8f100/0x2164c8d900
+   consumed ranges [(0, 64)]; differing bytes [(0, 4), (4, 8), (16, 20), (20, 24), (32, 36), (36, 40), (48, 52), (52, 56), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[0] byte 0: flash=0.841217 good=0.839925
+     float[1] byte 4: flash=2.89821e-08 good=-1.21383e-08
+     float[4] byte 16: flash=-4.12369e-09 good=1.89801e-09
+     float[5] byte 20: flash=-1.4955 good=-1.4932
+     float[8] byte 32: flash=-1.54071e-09 good=-1.81286e-09
+     float[9] byte 36: flash=-4.40324e-08 good=-4.36903e-08
+     float[12] byte 48: flash=0.00012207 good=6.10352e-05
+     float[13] byte 52: flash=359.667 good=359.115
+F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #0 addr 0x2164c86600/0x2164c86600
+   consumed ranges [(0, 80), (112, 120), (192, 272), (320, 328)]; differing bytes [(48, 52), (52, 56), (56, 60), (60, 64)]
+     float[12] byte 48: flash=492.562 good=480.061
+     float[13] byte 52: flash=761.376 good=742.639
+     float[14] byte 56: flash=1109.51 good=1104.46
+     float[15] byte 60: flash=1203.96 good=1198.94
+F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #1 addr 0x2164c86700/0x2164c86700
+   consumed ranges [(0, 80), (112, 120), (192, 272), (320, 328)]; differing bytes [(48, 52), (52, 56), (56, 60), (60, 64)]
+     float[12] byte 48: flash=492.562 good=480.061
+     float[13] byte 52: flash=761.376 good=742.639
+     float[14] byte 56: flash=1109.51 good=1104.46
+     float[15] byte 60: flash=1203.96 good=1198.94
+F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #2 addr 0x2164c86800/0x2164c86800
+   consumed ranges [(0, 80), (112, 120), (192, 272), (320, 328)]; differing bytes [(0, 4), (8, 12), (20, 24), (32, 36), (40, 44)]
+     float[0] byte 0: flash=-2.01957 good=-2.01717
+     float[2] byte 8: flash=-0.19891 good=-0.0990979
+     float[5] byte 20: flash=2.02935 good=2.0196
+     float[8] byte 32: flash=0.19891 good=0.0990979
+     float[10] byte 40: flash=-2.01957 good=-2.01717
+F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #3 addr 0x2164c87000/0x2164c87000
+   consumed ranges [(0, 80), (112, 120), (192, 272), (320, 328)]; differing bytes [(0, 4), (8, 12), (20, 24), (32, 36), (40, 44)]
+     float[0] byte 0: flash=-2.01957 good=-2.01717
+     float[2] byte 8: flash=-0.19891 good=-0.0990979
+     float[5] byte 20: flash=2.02935 good=2.0196
+     float[8] byte 32: flash=0.19891 good=0.0990979
+     float[10] byte 40: flash=-2.01957 good=-2.01717
+F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #4 addr 0x2164c87800/0x2164c87800
+   consumed ranges [(0, 80), (112, 120), (192, 272), (320, 328)]; differing bytes [(0, 4), (8, 12), (32, 36), (40, 44)]
+     float[0] byte 0: flash=0.980785 good=0.989177
+     float[2] byte 8: flash=0.19509 good=0.14673
+     float[8] byte 32: flash=-0.19509 good=-0.14673
+     float[10] byte 40: flash=0.980785 good=0.989177
+F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #5 addr 0x2164c88000/0x2164c88000
+   consumed ranges [(0, 80), (112, 120), (192, 272), (320, 328)]; differing bytes [(0, 4), (8, 12), (32, 36), (40, 44)]
+     float[0] byte 0: flash=0.980785 good=0.989177
+     float[2] byte 8: flash=0.19509 good=0.14673
+     float[8] byte 32: flash=-0.19509 good=-0.14673
+     float[10] byte 40: flash=0.980785 good=0.989177
+F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #6 addr 0x2164c88800/0x2164c88800
+   consumed ranges [(0, 80), (112, 120), (192, 272), (320, 328)]; differing bytes [(48, 52), (52, 56), (56, 60), (60, 64)]
+     float[12] byte 48: flash=492.562 good=480.061
+     float[13] byte 52: flash=761.376 good=742.639
+     float[14] byte 56: flash=1109.51 good=1104.46
+     float[15] byte 60: flash=1203.96 good=1198.94
+F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #7 addr 0x2164c88a00/0x2164c88a00
+   consumed ranges [(0, 80), (112, 120), (192, 272), (320, 328)]; differing bytes [(48, 52), (52, 56), (56, 60), (60, 64)]
+     float[12] byte 48: flash=-122.116 good=-134.617
+     float[13] byte 52: flash=-183.041 good=-201.778
+     float[14] byte 56: flash=855.243 good=850.199
+     float[15] byte 60: flash=950.967 good=945.948
+F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #8 addr 0x2164c88b00/0x2164c88b00
+   consumed ranges [(0, 80), (112, 120), (192, 272), (320, 328)]; differing bytes [(48, 52), (52, 56), (56, 60), (60, 64)]
+     float[12] byte 48: flash=-122.116 good=-134.617
+     float[13] byte 52: flash=-183.041 good=-201.778
+     float[14] byte 56: flash=855.243 good=850.199
+     float[15] byte 60: flash=950.967 good=945.948
+F11606 vs F11607 pass 6(g6) draws 109/109 out x0.32 | vs uniform 0 #9 addr 0x2164c88c00/0x2164c88c00
+   consumed ranges [(0, 80), (112, 120), (192, 272), (320, 328)]; differing bytes [(48, 52), (52, 56), (56, 60), (60, 64)]
+     float[12] byte 48: flash=-122.116 good=-134.617
+     float[13] byte 52: flash=-183.041 good=-201.778
+     float[14] byte 56: flash=855.243 good=850.199
+     float[15] byte 60: flash=950.967 good=945.948
+F11606 vs F11607 pass 8(g8) draws 49/49 out x0.29 | vs uniform 0 #0 addr 0x2164c93100/0x2164c93100
+   consumed ranges [(0, 64)]; differing bytes [(48, 52), (52, 56), (56, 60), (60, 64)]
+     float[12] byte 48: flash=-122.116 good=-134.617
+     float[13] byte 52: flash=152.93 good=134.193
+     float[14] byte 56: flash=855.243 good=850.199
+     float[15] byte 60: flash=950.967 good=945.948
+F11606 vs F11607 pass 8(g8) draws 49/49 out x0.29 | vs uniform 0 #1 addr 0x2164c93900/0x2164c93900
+   consumed ranges [(0, 64)]; differing bytes [(48, 52), (52, 56), (56, 60), (60, 64), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[12] byte 48: flash=-172.512 good=-185.012
+     float[13] byte 52: flash=152.93 good=134.193
+     float[14] byte 56: flash=855.243 good=850.199
+     float[15] byte 60: flash=950.967 good=945.948
+F11606 vs F11607 pass 8(g8) draws 49/49 out x0.29 | vs uniform 0 #2 addr 0x2164c93b00/0x2164c93b00
+   consumed ranges [(0, 64)]; differing bytes [(48, 52), (52, 56), (56, 60), (60, 64)]
+     float[12] byte 48: flash=-172.512 good=-185.012
+     float[13] byte 52: flash=152.93 good=134.193
+     float[14] byte 56: flash=855.243 good=850.199
+     float[15] byte 60: flash=950.967 good=945.948
+F11606 vs F11607 pass 8(g8) draws 49/49 out x0.29 | vs uniform 0 #3 addr 0x2164c93d00/0x2164c93d00
+   consumed ranges [(0, 64)]; differing bytes [(48, 52), (52, 56), (56, 60), (60, 64), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[12] byte 48: flash=-172.512 good=-185.012
+     float[13] byte 52: flash=152.93 good=134.193
+     float[14] byte 56: flash=855.243 good=850.199
+     float[15] byte 60: flash=950.967 good=945.948
+F11606 vs F11607 pass 8(g8) draws 49/49 out x0.29 | vs uniform 0 #4 addr 0x2164c93f00/0x2164c93f00
+   consumed ranges [(0, 64)]; differing bytes [(48, 52), (52, 56), (56, 60), (60, 64), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[12] byte 48: flash=-172.512 good=-185.012
+     float[13] byte 52: flash=152.93 good=134.193
+     float[14] byte 56: flash=855.243 good=850.199
+     float[15] byte 60: flash=950.967 good=945.948
+F11606 vs F11607 pass 8(g8) draws 49/49 out x0.29 | vs uniform 0 #5 addr 0x2164c94100/0x2164c94100
+   consumed ranges [(0, 64)]; differing bytes [(48, 52), (52, 56), (56, 60), (60, 64), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[12] byte 48: flash=-172.512 good=-185.012
+     float[13] byte 52: flash=152.93 good=134.193
+     float[14] byte 56: flash=855.243 good=850.199
+     float[15] byte 60: flash=950.967 good=945.948
+F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #0 addr 0x2164c96800/0x2164c96800
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(48, 52), (52, 56), (56, 60)]
+     float[12] byte 48: flash=-0.00385904 good=-0.0154689
+     float[13] byte 52: flash=0.413273 good=0.397176
+     float[14] byte 56: flash=0.908402 good=0.907934
+F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #1 addr 0x2164c96900/0x2164c96900
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(48, 52), (52, 56), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[12] byte 48: flash=-0.0221924 good=-0.0338022
+     float[13] byte 52: flash=0.403347 good=0.38725
+     float[16] byte 64: flash=0.2 good=0.233333
+F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #2 addr 0x2164c96b00/0x2164c96b00
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(48, 52), (52, 56), (56, 60)]
+     float[12] byte 48: flash=0.200308 good=0.188698
+     float[13] byte 52: flash=0.413273 good=0.397176
+     float[14] byte 56: flash=0.908402 good=0.907934
+F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #3 addr 0x2164c96c00/0x2164c96c00
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(48, 52), (52, 56), (64, 68), (80, 84), (84, 88), (88, 92), (92, 96)]
+     float[12] byte 48: flash=0.181974 good=0.170364
+     float[13] byte 52: flash=0.403347 good=0.38725
+     float[16] byte 64: flash=0.2 good=0.233333
+F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #4 addr 0x2164c96e00/0x2164c96e00
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(48, 52), (52, 56), (56, 60)]
+     float[12] byte 48: flash=0.014891 good=0.00328108
+     float[13] byte 52: flash=0.55031 good=0.534213
+     float[14] byte 56: flash=0.908402 good=0.907934
+F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #5 addr 0x2164c96f00/0x2164c96f00
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(48, 52), (52, 56), (56, 60)]
+     float[12] byte 48: flash=0.014891 good=0.00328108
+     float[13] byte 52: flash=0.55031 good=0.534213
+     float[14] byte 56: flash=0.908402 good=0.907934
+F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #6 addr 0x2164c97200/0x2164c97200
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(48, 52), (52, 56), (56, 60)]
+     float[12] byte 48: flash=0.014891 good=0.00328108
+     float[13] byte 52: flash=0.55031 good=0.534213
+     float[14] byte 56: flash=0.908402 good=0.907934
+F11606 vs F11607 pass 10(g10) draws 351/352 out x0.39 | vs uniform 0 #7 addr 0x2164c97300/0x2164c97300
+   consumed ranges [(0, 80), (112, 120)]; differing bytes [(48, 52), (52, 56), (56, 60)]
+     float[12] byte 48: flash=0.014891 good=0.00328108
+     float[13] byte 52: flash=0.55031 good=0.534213
+     float[14] byte 56: flash=0.908402 good=0.907934

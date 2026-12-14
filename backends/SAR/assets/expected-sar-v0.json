@@ -1,0 +1,107 @@
+{
+  "title": "01008D7016438000",
+  "name": "13 Sentinels: Aegis Rim",
+  "version": "v0",
+  "display_version": "1.00",
+  "sdk": "11.4.3",
+  "note": "Recorded from the player's base NSP after strict title/Meta/Program selection and full ExeFS and RomFS hash verification. Build IDs cross-check seedds/nxnative's Asian profile at 028a26319eae744d9c1ad90406624ae384a4c857. The memory layout below is published profile data for this module set, not a measurement from a HarmonyOS device.",
+  "program_nca": {
+    "base": "e3a0bb99ce73643c6389f41489a12d47.nca"
+  },
+  "modules": [
+    "main",
+    "subsdk0",
+    "sdk"
+  ],
+  "build_id": {
+    "main": "311947020f64f5742ce3c16162c4d87f",
+    "subsdk0": "507f19d1240d09d00992248e8a0fd77e",
+    "sdk": "2d369d9999e3e10e665106f840ffff9b",
+    "rtld": "6f8b1226cc8cd958021d6bfd226ebf23"
+  },
+  "exefs_sha256": {
+    "main": "668b0c64e0ea20b06ab85d2012b63c656a097a846af418c8a28c31f2a2bdf12d",
+    "main.npdm": "57716699aac3372ad10f22160f78a9769a2af767f3616402b0af28eb642ccf52",
+    "rtld": "bc175ad9865adb48f9cbe9d7993ddb3367d3771bc06642c87d16ccf4f4dc9ff4",
+    "sdk": "1c9f198a91c0bcfee5cf8f5b53fb941895e91334dfb766ce79fc68576797f017",
+    "subsdk0": "67a38fcf89cd13e040a021eb3d157072f38ebf6680a907874c35c7b231b5d4e2"
+  },
+  "npdm": {
+    "name": "Application",
+    "flags": "0x27",
+    "address_space": "39-bit",
+    "system_resource_size": 0,
+    "main_thread_priority": 44,
+    "main_thread_core": 0,
+    "main_thread_stack_size": 1048576,
+    "program_id": "01008D7016438000"
+  },
+  "memory": {
+    "mem_reserve": "0x100000000",
+    "mem_alias": "0x10000000",
+    "mem_stack": "0x10000000",
+    "app_pool": "0xCD500000",
+    "system_resource_size": 0,
+    "alloc_big_align": true
+  },
+  "depth_mode": "zero",
+  "shaders": {
+    "note": "Verified independently from the base v0 main and the public Asian nxnative profile at 028a26319eae744d9c1ad90406624ae384a4c857. Repeated GLSLC outputs are allowed, but every oracle source offset must occur among all outputs for its key; the first output in file order is not an identity gate.",
+    "main": {
+      "sha256": "668b0c64e0ea20b06ab85d2012b63c656a097a846af418c8a28c31f2a2bdf12d"
+    },
+    "keys": 751,
+    "by_stage": {
+      "ps": 375,
+      "vs": 376
+    },
+    "sorted_keys_sha256": "1b7b1283312805dd8699aca4cd12ab0015028b5a517445e7dbcb59209bc4f90b",
+    "sorted_prefix16_sha256": "7643f0f29e61e2e7095bbf8d510558f4b7448a108c7c1378cce99a1e086ec06d",
+    "glslc_outputs": 838,
+    "outputs_by_stage": {
+      "ps": 456,
+      "vs": 382
+    },
+    "gpu_code_versions": {
+      "outputs": {
+        "1.16": 838
+      }
+    },
+    "glslc_api_versions": {
+      "17.21": 838
+    }
+  },
+  "image": {
+    "main": {
+      "text": 4526400,
+      "rodata": 12647440,
+      "data": 538032,
+      "bss": 20433488,
+      "size": 38150144
+    },
+    "subsdk0": {
+      "text": 3445104,
+      "rodata": 2161836,
+      "data": 197496,
+      "bss": 1162376,
+      "size": 6971392
+    },
+    "sdk": {
+      "text": 5822768,
+      "rodata": 6840808,
+      "data": 416248,
+      "bss": 759304,
+      "size": 13844480
+    }
+  },
+  "rewritten_sha256": {
+    "main.patched.bin": "4f28be43b2975a9ac00f0ca3a06ffb50151883c2331f71651690172b1d769587",
+    "subsdk0.patched.bin": "e84539bb052a880b97ad759dea2115e3fa557dae0390cc4a8900716fc56ab388",
+    "sdk.patched.bin": "31f8d4331e89291232776b3edfb0ed097bbce7761179eb7311ccf590f6e2a649"
+  },
+  "romfs": {
+    "romfs_size": 4389309404,
+    "romfs_sha256": "620d30ab1adceca458948454a7b342b19fcd948f25dfa75eae2e6ae1fb3952ce",
+    "files": 3
+  }
+}
